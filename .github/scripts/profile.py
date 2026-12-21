@@ -1,5 +1,6 @@
 """Refresh the profile from public project data. Requires only Python 3.10+."""
 from collections import Counter
+from datetime import date, datetime, timedelta, timezone
 from html import escape
 import json
 from math import cos, sin, radians
@@ -14,6 +15,12 @@ ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "assets"
 START = "<!-- top-projects:start -->"
 END = "<!-- top-projects:end -->"
+PROJECT_ICONS = {
+    "OS": "🖥️", "TerminalX": "💻", "AI_Chatbot": "🤖", "Password-Cracker": "🔐",
+    "Diabetes-Prediction-ML": "🩺", "Precedent": "📋", "bobship": "🚢", "TetriX": "🎮",
+    "DSA": "🧩", "AutoTap": "🖱️", "CalcPro": "🧮", "WebMiner": "🔎",
+    "RecycleRadar": "♻️", "SmartPark": "🅿️", "Farm2Table": "🌾",
+}
 
 
 def pages(path, **params):
@@ -35,6 +42,26 @@ def pages(path, **params):
         page += 1
 
 
+def weekly_totals(weeks, today):
+    """Return the last 12 complete Monday–Sunday weeks, oldest first."""
+    days = {}
+    for week in weeks:
+        for entry in week["contributionDays"]:
+            day = date.fromisoformat(entry["date"])
+            count = entry["contributionCount"]
+            if day in days or not isinstance(count, int) or count < 0:
+                raise ValueError(f"Invalid calendar entry for {day}")
+            days[day] = count
+    monday = today - timedelta(days=today.weekday())
+    result = []
+    for n in range(12, 0, -1):
+        start = monday - timedelta(weeks=n)
+        # A missing day is an incomplete response, never a zero contribution count.
+        total = sum(days[start + timedelta(days=d)] for d in range(7))
+        result.append((start, total))
+    return result
+
+
 def public_activity():
     """Count public PRs and issues, then deduplicate repositories across contribution types."""
     query = """
@@ -43,7 +70,10 @@ def public_activity():
       tickets: search(type: ISSUE, query: $issues, first: 1) { issueCount }
       user(login: $owner) {
         contributionsCollection {
-          contributionCalendar { totalContributions }
+          contributionCalendar {
+            totalContributions
+            weeks { contributionDays { date contributionCount } }
+          }
           commits: commitContributionsByRepository(maxRepositories: 100) { repository { id isPrivate } }
           issues: issueContributionsByRepository(maxRepositories: 100) { repository { id isPrivate } }
           pulls: pullRequestContributionsByRepository(maxRepositories: 100) { repository { id isPrivate } }
@@ -75,8 +105,10 @@ def public_activity():
     groups.append(year["created"]["nodes"])
     ids = {entry["repository"]["id"] for group in groups for entry in group
            if entry and entry.get("repository") and not entry["repository"]["isPrivate"]}
+    calendar = year["contributionCalendar"]
+    trend = weekly_totals(calendar["weeks"], datetime.now(timezone.utc).date())
     return (info["pulls"]["issueCount"], info["tickets"]["issueCount"],
-            year["contributionCalendar"]["totalContributions"], len(ids))
+            calendar["totalContributions"], len(ids), trend)
 
 
 def projects():
@@ -146,7 +178,46 @@ def statistics(total, commits, stars, forks):
     return svg(", ".join(f"{name}: {n}" for _, _, name, n in rows), 420, 232, body)
 
 
-def activity(pulls, issues, contributions, repositories):
+def timeline(weeks):
+    """Plot weekly GitHub contributions using a zero baseline and exact point labels."""
+    first, last = weeks[0][0], weeks[-1][0] + timedelta(days=6)
+    start = first.strftime("%d %b %Y" if first.year != last.year else "%d %b")
+    span = f"{start} – {last:%d %b %Y}"
+    total = sum(n for _, n in weeks)
+    peak = max(1, max(n for _, n in weeks))
+    points = [(54 + 68 * i, 332 - round(112 * n / peak)) for i, (_, n) in enumerate(weeks)]
+    coords = " ".join(f"{x},{y}" for x, y in points)
+    body = [
+        '<defs><linearGradient id="trend" gradientUnits="userSpaceOnUse" x1="54" x2="802">'
+        f'<stop stop-color="{BLUE}"/><stop offset=".5" stop-color="{MINT}"/>'
+        f'<stop offset="1" stop-color="{LILAC}"/></linearGradient>'
+        '<linearGradient id="wash" gradientUnits="userSpaceOnUse" x2="0" y1="220" y2="332">'
+        f'<stop stop-color="{MINT}" stop-opacity=".23"/>'
+        f'<stop offset="1" stop-color="{BLUE}" stop-opacity=".025"/></linearGradient></defs>',
+        f'<rect x="4.5" y="132.5" width="847" height="244" rx="15" fill="#101722" stroke="{LINE}"/>',
+        icon("activity", 26, 151, MINT),
+        label(61, 170, "Weekly contributions", 20, FG, 650),
+        label(830, 169, f"{total:,} total   ·   {span}", 16, MUTED, 500, "end"),
+        f'<path d="M28 192H828M28 332H828" stroke="{LINE}"/>',
+        f'<path d="M28 220H828M28 276H828" stroke="{LINE}" stroke-dasharray="3 6"/>',
+        f'<polygon points="54,332 {coords} 802,332" fill="url(#wash)"/>',
+        f'<polyline points="{coords}" fill="none" stroke="url(#trend)" stroke-width="3" '
+        'stroke-linecap="round" stroke-linejoin="round"/>',
+    ]
+    for (day, count), (x, y) in zip(weeks, points):
+        color = LILAC if x == points[-1][0] else MINT
+        body += [
+            f'<circle cx="{x}" cy="{y}" r="5" fill="{color}" stroke="#101722" stroke-width="2"/>',
+            '<g stroke="#101722" stroke-width="4" paint-order="stroke" stroke-linejoin="round">'
+            + label(x, y - 12, f"{count:,}", 16, FG, 650, "middle") + '</g>',
+            label(x, 359, f"{day.day} {day:%b}", 14, MUTED, 400, "middle"),
+        ]
+    description = f"{span}. Weekly contributions by start date. " + ", ".join(
+        f"{day:%d %b}: {n}" for day, n in weeks)
+    return body, description
+
+
+def activity(pulls, issues, contributions, repositories, weeks):
     """Pair the lifetime totals with the rolling year, keeping the periods visible."""
     body = []
     groups = [
@@ -164,9 +235,10 @@ def activity(pulls, issues, contributions, repositories):
             label(x + 105, 95, first, 16, MUTED, 400, "middle"),
             label(x + 315, 95, second, 16, MUTED, 400, "middle"),
         ]
+    chart, description = timeline(weeks)
     return svg(f"All time: {pulls} public pull requests, {issues} public issues. "
-               f"Past 12 months: {contributions} contributions, {repositories} public repositories.",
-               856, 118, body)
+               f"Past 12 months: {contributions} contributions, {repositories} public repositories. "
+               + description, 856, 377, body + chart)
 
 
 def languages(counts):
@@ -235,7 +307,8 @@ def ranking(repos):
         url = f"https://github.com/{OWNER}/{name}"
         fork = " (fork)" if r["fork"] else ""
         history = f"{url}/commits?author={OWNER}"
-        lines.append(f'| [{name}]({url}){fork} | {r["language"] or "—"} | [{r["commits"]:,}]({history}) |')
+        title = f'{PROJECT_ICONS.get(name, "📦")} [{name}]({url})'
+        lines.append(f'| {title}{fork} | {r["language"] or "—"} | [{r["commits"]:,}]({history}) |')
     return "\n".join(lines)
 
 
