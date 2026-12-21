@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="3" viewBox="0 0 848 3" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#71bdff" stop-opacity=".35"/>
+      <stop offset="14%" stop-color="#71bdff"/>
+      <stop offset="50%" stop-color="#5bdbb0"/>
+      <stop offset="86%" stop-color="#c4a3ff"/>
+      <stop offset="100%" stop-color="#c4a3ff" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <rect width="848" height="3" rx="1.5" fill="url(#spectrum)"/>
+</svg>

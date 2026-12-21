@@ -2,15 +2,19 @@
 
 # Hi, I'm Amal Bijoy <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" alt="👋" width="30" height="30" />
 
+**Build it. Understand it. Improve it.**
+
 ### Aspiring Software Engineer · AI/ML · Systems Programming
 
 I enjoy building **developer tools** and exploring how **operating systems** work, from the bootloader to the shell.
 
 B.Tech in Computer Science and Engineering (AI &amp; ML) · IARE, Hyderabad
 
+🎌 Anime · 💻 Competitive Programming · 🐧 Linux · 💪 Fitness
+
 </div>
 
----
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 ## 🎯 What I'm focused on
 
@@ -40,19 +44,28 @@ Building web apps and tools that are easy to set up, test and debug.
 </tr>
 </table>
 
----
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Projects
 
+### ⭐ Featured project · [OS](https://github.com/amalbijoy/OS)
+
+A 512-byte x86 boot sector loads 16 sectors from disk and switches the CPU to 32-bit protected mode. The C kernel then writes its first message directly to VGA memory.
+
+```text
+OS: kernel started in 32-bit protected mode.
+```
+
+[Bootloader](https://github.com/amalbijoy/OS/blob/main/boot/boot.asm) · [Kernel entry](https://github.com/amalbijoy/OS/blob/main/kernel/entry.asm) · [C kernel](https://github.com/amalbijoy/OS/blob/main/kernel/kernel.c) · [Build with Make and run in QEMU](https://github.com/amalbijoy/OS#build-and-run)
+
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| [OS](https://github.com/amalbijoy/OS) | A [512-byte boot sector](https://github.com/amalbijoy/OS/blob/main/boot/boot.asm) loads 16 sectors from disk and switches to 32-bit protected mode. A [C kernel](https://github.com/amalbijoy/OS/blob/main/kernel/kernel.c) then writes directly to VGA memory. | C · x86 assembly · Make · QEMU |
 | [TerminalX](https://github.com/amalbijoy/TerminalX) | A cross-platform terminal with file, process and network utilities. Windows commands and Unix aliases such as `dir` and `ls` share the same implementation. | Python · psutil |
 | [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
 | [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
 | [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
 
----
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 ## 🏅 Hackathons & technical events
 
@@ -61,7 +74,7 @@ Building web apps and tools that are easy to set up, test and debug.
 - **[BobShip](https://github.com/amalbijoy/bobship)** · IBM Bob 2.0 Hackathon · lablab.ai<br />
   A TypeScript MCP server runs release checks for IBM Bob. A Python engine scores the results, and a dashboard compares reports before and after a change.
 
----
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 ## 🗂️ More projects
 
@@ -83,7 +96,7 @@ Building web apps and tools that are easy to set up, test and debug.
 
 </details>
 
----
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 ## 💻 Tech stack
 
@@ -165,7 +178,7 @@ Building web apps and tools that are easy to set up, test and debug.
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 ## 📊 Coding & GitHub activity
 
@@ -216,11 +229,11 @@ Building web apps and tools that are easy to set up, test and debug.
   <img src="https://streak-stats.demolab.com/?user=amalbijoy&amp;theme=dark&amp;background=101722&amp;border=303B4B&amp;stroke=303B4B&amp;ring=71BDFF&amp;fire=F8C564&amp;currStreakNum=EDF3FA&amp;sideNums=EDF3FA&amp;currStreakLabel=71BDFF&amp;sideLabels=A7B7CD&amp;dates=A7B7CD&amp;border_radius=15" alt="Amal's GitHub contribution streak" />
 </p>
 
----
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
-### Build it. Understand it. Improve it.
+## 🌐 Connect
 
 For questions, [email me](mailto:amalbijoy2007@gmail.com) or open an issue on the relevant repository.
 
