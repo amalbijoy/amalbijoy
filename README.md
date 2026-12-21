@@ -42,7 +42,7 @@ Building web apps and tools that are easy to set up, test and debug.
 
 ## About me
 
-I work mainly with **Java, Python and SQL** on **Linux Mint**, and I'm learning to build **MERN** apps and evaluate **machine learning models** on new data.
+I work mainly with **Java, Python and SQL** on **Linux Mint**. As I learn the **MERN stack**, I enjoy tracing what happens between a click in the browser and a change in the database. That same curiosity draws me to **AI model development**. I'm especially interested in how training data shapes a model's behavior and how to test whether fine-tuning helps it solve unfamiliar problems.
 
 ## Projects
 
