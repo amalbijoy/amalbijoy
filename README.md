@@ -2,8 +2,6 @@
 
 I'm a B.Tech student in **Computer Science and Engineering (AI & ML)** at IARE, Hyderabad. I build Python tools, experiment with x86 systems and practice [data structures and algorithms in Java](https://github.com/amalbijoy/DSA).
 
-[LinkedIn](https://www.linkedin.com/in/amal-bijoy-1b368837b/) · [LeetCode](https://leetcode.com/u/amalbijoy/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/amalbijoy) · [CodeChef](https://www.codechef.com/users/nullkernel)
-
 ## Projects to explore
 
 **[OS](https://github.com/amalbijoy/OS) · C and x86 assembly**
@@ -48,3 +46,10 @@ TetriX is a falling-block game that previews where each piece will land. Each se
 </details>
 
 [Get in touch](mailto:amalbijoy2007@gmail.com) if you're working on operating systems, developer tools or small language models that run on modest hardware.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/amal-bijoy-1b368837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/amalbijoy/"><img src="https://img.shields.io/badge/LeetCode-amalbijoy-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode profile" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/amalbijoy"><img src="https://img.shields.io/badge/GeeksforGeeks-amalbijoy-2F8D46?style=for-the-badge&amp;logo=geeksforgeeks&amp;logoColor=white" alt="GeeksforGeeks profile" /></a>
+  <a href="https://www.codechef.com/users/nullkernel"><img src="https://img.shields.io/badge/CodeChef-nullkernel-5B4638?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef profile" /></a>
+</p>
