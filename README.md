@@ -6,7 +6,7 @@ I'm a B.Tech student in **Computer Science and Engineering (AI & ML)** at IARE, 
 
 ## Projects to explore
 
-**[AmalOS](https://github.com/amalbijoy/OS) · C and x86 assembly**
+**[OS](https://github.com/amalbijoy/OS) · C and x86 assembly**
 
 My [512-byte boot sector](https://github.com/amalbijoy/OS/blob/main/boot/boot.asm) reads 16 sectors from disk and switches the CPU to 32-bit protected mode. From there, a [small C kernel](https://github.com/amalbijoy/OS/blob/main/kernel/kernel.c) writes its first message directly to VGA memory.
 
