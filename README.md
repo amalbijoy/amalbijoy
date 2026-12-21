@@ -1,6 +1,8 @@
 # Hi, I'm Amal Bijoy
 
-I'm a B.Tech student in **Computer Science and Engineering (AI & ML)** at IARE, Hyderabad. I build Python tools, experiment with x86 systems and practice [data structures and algorithms in Java](https://github.com/amalbijoy/DSA).
+I'm a B.Tech student in **Computer Science and Engineering (AI & ML)** at IARE, Hyderabad. I work mostly with **Java, Python and SQL**, and I'm learning to build full-stack apps with **MERN**.
+
+I enjoy building developer tools, exploring how operating systems boot and finding ways to run language models on laptops with limited memory.
 
 ## Projects to explore
 
@@ -25,15 +27,33 @@ TetriX is a falling-block game that previews where each piece will land. Each se
 
 ## Tech stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,c,js,ts,html,css,bash,powershell,react,tailwind,vite,nodejs,fastapi,flask,mongodb,sqlite,sklearn,git,github,githubactions,vscode,mint,ubuntu,windows,latex,md&amp;perline=9" alt="Java, Python, C, JavaScript, TypeScript, HTML, CSS, Bash, PowerShell, React, Tailwind CSS, Vite, Node.js, FastAPI, Flask, MongoDB, SQLite, scikit-learn, Git, GitHub, GitHub Actions, VS Code, Linux Mint, Ubuntu, Windows, LaTeX, Markdown" />
+</p>
+
+<p align="center">
+  <strong>Learning &amp; coursework</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=express,pytorch,cs,kotlin,flutter,androidstudio&amp;perline=6" alt="Express.js, PyTorch, C#, Kotlin, Flutter, Android Studio" />
+</p>
+
+<details>
+<summary><strong>All technologies by area</strong></summary>
+
 | Area | Technologies |
 | --- | --- |
-| Programming | Java, Python, C, x86 assembly, JavaScript, TypeScript |
-| Web and APIs | HTML, CSS, React, Tailwind CSS, FastAPI, Flask, Streamlit, Node.js |
+| Programming | Java (OOP and DSA), Python, C, x86 assembly, JavaScript, TypeScript |
+| Web and APIs | HTML, CSS, React, Tailwind CSS, Vite, Node.js, FastAPI, Flask, Streamlit |
 | Databases | SQL, PL/SQL, SQLite, MongoDB, SQLAlchemy |
-| Machine learning | NumPy, pandas, scikit-learn · Learning PyTorch |
-| Development | Linux Mint, Bash, Git, GitHub Actions, Make, NASM, QEMU, MCP |
+| Machine learning | NumPy, pandas, scikit-learn, Google Colab |
+| Systems | Linux Mint, Ubuntu, Windows, Bash, PowerShell, Windows Terminal, NASM, Make, QEMU |
+| Development | Git, GitHub, GitHub Actions, VS Code, npm, Pygame, MCP |
+| Documentation | Markdown, LaTeX |
+| Team project architecture | Google ADK, Hindsight |
+| Learning | MERN (MongoDB, Express.js, React, Node.js), PyTorch |
+| Coursework | C#, Kotlin, Flutter, Android Studio |
+| Exploring | OpenCode, llama.cpp for local inference |
 
-**MERN bootcamp** · I'm learning how to connect a React frontend to MongoDB through an Express.js API running on Node.js.
+</details>
 
 <details>
 <summary><strong>More projects and practice</strong></summary>
