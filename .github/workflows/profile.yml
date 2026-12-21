@@ -31,7 +31,7 @@ jobs:
       - name: Publish only changed cards and rankings
         run: |
           set -eu
-          git add -- README.md assets/statistics.svg assets/languages.svg assets/trophies.svg
+          git add -- README.md assets/statistics.svg assets/activity.svg assets/languages.svg assets/trophies.svg
           if git diff --cached --quiet; then
             echo "Profile figures are unchanged."
             exit 0

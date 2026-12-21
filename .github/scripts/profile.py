@@ -35,6 +35,50 @@ def pages(path, **params):
         page += 1
 
 
+def public_activity():
+    """Count public PRs and issues, then deduplicate repositories across contribution types."""
+    query = """
+    query ProfileActivity($owner: String!, $prs: String!, $issues: String!) {
+      pulls: search(type: ISSUE, query: $prs, first: 1) { issueCount }
+      tickets: search(type: ISSUE, query: $issues, first: 1) { issueCount }
+      user(login: $owner) {
+        contributionsCollection {
+          contributionCalendar { totalContributions }
+          commits: commitContributionsByRepository(maxRepositories: 100) { repository { id isPrivate } }
+          issues: issueContributionsByRepository(maxRepositories: 100) { repository { id isPrivate } }
+          pulls: pullRequestContributionsByRepository(maxRepositories: 100) { repository { id isPrivate } }
+          reviews: pullRequestReviewContributionsByRepository(maxRepositories: 100) { repository { id isPrivate } }
+          created: repositoryContributions(first: 100) {
+            nodes { repository { id isPrivate } }
+            pageInfo { hasNextPage }
+          }
+        }
+      }
+    }
+    """
+    variables = {"owner": OWNER, "prs": f"author:{OWNER} is:pr is:public",
+                 "issues": f"author:{OWNER} is:issue is:public"}
+    data = json.dumps({"query": query, "variables": variables}).encode()
+    request = Request("https://api.github.com/graphql", data=data, headers={
+        "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+        "Content-Type": "application/json", "User-Agent": "profile-cards",
+    })
+    with urlopen(request, timeout=30) as response:
+        result = json.load(response)
+    if result.get("errors"):
+        raise ValueError("; ".join(e["message"] for e in result["errors"]))
+    info = result["data"]
+    year = info["user"]["contributionsCollection"]
+    groups = [year[key] for key in ("commits", "issues", "pulls", "reviews")]
+    if year["created"]["pageInfo"]["hasNextPage"] or any(len(g) >= 100 for g in groups):
+        raise ValueError("Contribution data may be truncated. Check the repository limits.")
+    groups.append(year["created"]["nodes"])
+    ids = {entry["repository"]["id"] for group in groups for entry in group
+           if entry and entry.get("repository") and not entry["repository"]["isPrivate"]}
+    return (info["pulls"]["issueCount"], info["tickets"]["issueCount"],
+            year["contributionCalendar"]["totalContributions"], len(ids))
+
+
 def projects():
     for repo in pages(f"users/{OWNER}/repos", type="owner", sort="full_name"):
         name = repo["name"]
@@ -100,6 +144,29 @@ def statistics(total, commits, stars, forks):
         body += [icon(symbol, 24, y - 16, color, .82), label(56, y, caption),
                  label(395, y, f"{count:,}", 19, color, 700, "end")]
     return svg(", ".join(f"{name}: {n}" for _, _, name, n in rows), 420, 232, body)
+
+
+def activity(pulls, issues, contributions, repositories):
+    """Pair the lifetime totals with the rolling year, keeping the periods visible."""
+    body = []
+    groups = [
+        ("All time", "Pull requests", pulls, "Issues opened", issues, BLUE, LILAC),
+        ("Past 12 months", "Contributions", contributions, "Repositories", repositories, MINT, GOLD),
+    ]
+    for i, (title, first, n, second, m, left, right) in enumerate(groups):
+        x = 4 + i * 428
+        body += [
+            f'<rect x="{x+.5}" y=".5" width="419" height="117" rx="15" fill="#101722" stroke="{LINE}"/>',
+            label(x + 210, 27, title, 16, FG, 600, "middle"),
+            f'<path d="M{x+210} 42v58" stroke="{LINE}"/>',
+            label(x + 105, 69, f"{n:,}", 27, left, 700, "middle"),
+            label(x + 315, 69, f"{m:,}", 27, right, 700, "middle"),
+            label(x + 105, 95, first, 16, MUTED, 400, "middle"),
+            label(x + 315, 95, second, 16, MUTED, 400, "middle"),
+        ]
+    return svg(f"All time: {pulls} public pull requests, {issues} public issues. "
+               f"Past 12 months: {contributions} contributions, {repositories} public repositories.",
+               856, 118, body)
 
 
 def languages(counts):
@@ -187,13 +254,14 @@ def render(repos):
     }
 
 
-def write(repos):
+def write(repos, totals):
     readme = ROOT / "README.md"
     src = readme.read_text(encoding="utf-8")
     if src.count(START) != 1 or src.count(END) != 1 or src.index(END) < src.index(START):
         raise ValueError("Check top-projects markers in README.md")
     updated = src[:src.index(START)] + START + "\n\n" + ranking(repos) + "\n\n" + src[src.index(END):]
     cards = render(repos)
+    cards["activity.svg"] = activity(*totals)
     ASSETS.mkdir(exist_ok=True)
     for file, payload in cards.items():
         (ASSETS / file).write_text(payload, encoding="utf-8")
@@ -201,4 +269,4 @@ def write(repos):
 
 
 if __name__ == "__main__":
-    write(list(projects()))
+    write(list(projects()), public_activity())
