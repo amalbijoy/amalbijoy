@@ -1,0 +1,204 @@
+"""Refresh the profile from public project data. Requires only Python 3.10+."""
+from collections import Counter
+from html import escape
+import json
+from math import cos, sin, radians
+import os
+from pathlib import Path
+import re
+from urllib.parse import urlencode, quote
+from urllib.request import Request, urlopen
+
+OWNER = "amalbijoy"
+ROOT = Path(__file__).resolve().parents[2]
+ASSETS = ROOT / "assets"
+START = "<!-- top-projects:start -->"
+END = "<!-- top-projects:end -->"
+
+
+def pages(path, **params):
+    """Read all pages. Errors abort the run before publishing partial data."""
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-cards"}
+    if token := os.getenv("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {token}"
+    page = 1
+    while True:
+        query = urlencode(dict(params, per_page=100, page=page))
+        req = Request(f"https://api.github.com/{path}?{query}", headers=headers)
+        with urlopen(req, timeout=30) as response:
+            rows = json.load(response)
+            if not isinstance(rows, list):
+                raise ValueError("Expected a GitHub API list")
+            yield from rows
+            if 'rel="next"' not in response.headers.get("Link", ""):
+                return
+        page += 1
+
+
+def projects():
+    for repo in pages(f"users/{OWNER}/repos", type="owner", sort="full_name"):
+        name = repo["name"]
+        if (repo["private"] or repo["visibility"] != "public" or name.lower() == OWNER
+                or repo["owner"]["login"].lower() != OWNER or repo["size"] == 0):
+            continue
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
+            raise ValueError("Unexpected repository name")
+        commits = pages(f"repos/{OWNER}/{quote(name)}/commits", author=OWNER)
+        yield dict(name=name, fork=repo["fork"], language=repo["language"],
+                   stars=repo["stargazers_count"], forks=repo["forks_count"],
+                   commits=sum(1 for _ in commits))
+
+
+BLUE, MINT, GOLD, LILAC = "#71bdff", "#5bdbb0", "#f8c564", "#c4a3ff"
+FG, MUTED, LINE = "#edf3fa", "#a7b7cd", "#303b4b"
+ICONS = {
+    "activity": "M2 12h5l3-8 4 16 3-8h5",
+    "code": "M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18",
+    "book": "M5 20V5a2 2 0 012-2h12v14H7a2 2 0 000 4h12v-4M9 7h6M9 11h4",
+    "commit": "M1 12h6m10 0h6M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0",
+    "star": "M12 2l3.1 6.4 7.1 1-5.2 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.2-5 7.1-1z",
+    "fork": ("M4 5a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M15 5a2.5 2.5 0 1 0 5 0 "
+             "2.5 2.5 0 1 0-5 0M9.5 19a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0"
+             "M6.5 7.5v2a2.5 2.5 0 002.5 2.5h6a2.5 2.5 0 002.5-2.5v-2M12 12v4.5"),
+}
+
+
+def icon(name, x, y, color, scale=1):
+    return (f'<path d="{ICONS[name]}" transform="translate({x} {y}) scale({scale})" '
+            f'fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" '
+            'stroke-linejoin="round"/>')
+
+
+def label(x, y, value, size=16, color=FG, weight=400, anchor="start"):
+    return (f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" '
+            f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
+
+
+def svg(title, w, h, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
+            f'viewBox="0 0 {w} {h}" role="img" aria-label="{escape(title)}">\n'
+            f'<title>{escape(title)}</title>\n'
+            '<g font-family="Segoe UI, Ubuntu, Arial, sans-serif">\n'
+            + "\n".join(body) + "\n</g>\n</svg>\n")
+
+
+def card(title, symbol, accent):
+    return [
+        f'<rect x=".5" y=".5" width="419" height="231" rx="15" fill="#101722" stroke="{LINE}"/>',
+        icon(symbol, 22, 19, accent),
+        label(57, 38, title, 20, FG, 650),
+        f'<path d="M22 57h376" stroke="{LINE}"/>',
+    ]
+
+
+def statistics(total, commits, stars, forks):
+    rows = [("book", BLUE, "Public projects", total), ("commit", MINT, "Authored commits", commits),
+            ("star", GOLD, "Stars on original projects", stars), ("fork", LILAC, "Forks of original projects", forks)]
+    body = card("GitHub statistics", "activity", MINT)
+    for i, (symbol, color, caption, count) in enumerate(rows):
+        y = 90 + 38 * i
+        body += [icon(symbol, 24, y - 16, color, .82), label(56, y, caption),
+                 label(395, y, f"{count:,}", 19, color, 700, "end")]
+    return svg(", ".join(f"{name}: {n}" for _, _, name, n in rows), 420, 232, body)
+
+
+def languages(counts):
+    ranked = sorted(counts.items(), key=lambda p: (-p[1], p[0]))
+    if len(ranked) > 5:
+        ranked = ranked[:4] + [("Other", sum(n for _, n in ranked[4:]))]
+    total = sum(counts.values())
+    colors = {"Python": BLUE, "HTML": "#ff946a", "Assembly": MINT, "Java": LILAC, "JavaScript": GOLD}
+    fallback = [c for c in (BLUE, "#ff946a", MINT, LILAC, GOLD) if c not in
+                [colors.get(name) for name, _ in ranked]]
+    body = card("Most-used languages", "code", BLUE)
+    if not total:
+        body.append(label(210, 140, "No primary languages yet", 16, MUTED, 400, "middle"))
+    angle = -90
+    for i, (lang, n) in enumerate(ranked):
+        color = colors.get(lang) or fallback.pop()
+        span = 360 * n / total
+        gap = min(1.4, span * .12)
+        a, b = radians(angle + gap), radians(angle + span - gap)
+        arc = (f'M{96+58*cos(a):.3f} {143+58*sin(a):.3f} A58 58 0 {int(b-a>radians(180))} 1 '
+               f'{96+58*cos(b):.3f} {143+58*sin(b):.3f}')
+        angle += span
+        y = 149 + 30 * (i - (len(ranked) - 1) / 2)
+        short = lang if len(lang) <= 15 else lang[:14] + "…"
+        body += [f'<path d="{arc}" stroke="{color}" stroke-width="16" fill="none"/>',
+                 f'<circle cx="197" cy="{y-6}" r="5" fill="{color}"/>',
+                 label(212, y, short), label(394, y, n, 16, color, 700, "end")]
+    if total:
+        body += [label(96, 144, total, 29, FG, 700, "middle"),
+                 label(96, 164, "projects", 13, MUTED, 400, "middle")]
+    return svg("Primary languages by project. " + ", ".join(f"{k}: {v}" for k,v in ranked), 420, 232, body)
+
+
+def trophies(commits, originals, stars, languages):
+    """Display earned milestones, not an invented GitHub rank."""
+    criteria = [(commits, [1, 10, 50, 100, 250, 500, 1000, 2500, 5000], "Commits", GOLD),
+                (originals, [1, 5, 10, 20, 35, 50, 100], "Original projects", BLUE),
+                (stars, [1, 5, 10, 25, 50, 100, 250, 500], "Stars earned", MINT),
+                (languages, [1, 3, 5, 8, 10, 15, 20], "Languages", LILAC)]
+    body, titles = [], []
+    for i, (count, steps, caption, color) in enumerate(criteria):
+        tier = max((v for v in steps if v <= count), default=0)
+        cx = 107 + 214 * i
+        amount = f"{tier:,}+" if tier else "—"
+        titles.append(f"{caption}: {amount}")
+        body += [
+            f'<rect x="{cx-101}" y="1" width="202" height="130" rx="14" fill="#101722" stroke="{LINE}"/>',
+            f'<g transform="translate({cx},36)" fill="{color}">',
+            '<circle r="26" opacity=".09"/>',
+            '<path d="M-12-14H12L10-3Q9 7 0 8Q-9 7-10-3Z"/>',
+            f'<path d="M-11-10H-18Q-18 2-8 2M11-10H18Q18 2 8 2M0 7V14M-7 15H7" '
+            f'fill="none" stroke="{color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+            '<path d="M0-10L1.8-6.2L6-5.5L3-2.6L3.7 1.6L0-.4L-3.7 1.6L-3-2.6L-6-5.5L-1.8-6.2Z" fill="#101722"/>',
+            '<path d="M-36-8l1.4 3L-31-4l-3.6 1L-36 0l-1.4-3L-41-4l3.6-1Z'
+            'M36 2l1.4 3L41 6l-3.6 1L36 10l-1.4-3L31 6l3.6-1Z"/></g>',
+            label(cx, 88, amount, 25, color, 700, "middle"),
+            label(cx, 113, caption, 16, FG, 500, "middle")]
+    return svg("Project milestones. " + ", ".join(titles), 856, 132, body)
+
+
+def ranking(repos):
+    lines = ["| Repository | Primary language | Authored commits |", "| :-- | :-- | --: |"]
+    top = sorted((r for r in repos if r["commits"]), key=lambda r: (-r["commits"], r["name"].lower()))
+    for r in top[:5]:
+        name = r["name"]
+        url = f"https://github.com/{OWNER}/{name}"
+        fork = " (fork)" if r["fork"] else ""
+        history = f"{url}/commits?author={OWNER}"
+        lines.append(f'| [{name}]({url}){fork} | {r["language"] or "—"} | [{r["commits"]:,}]({history}) |')
+    return "\n".join(lines)
+
+
+def render(repos):
+    if not repos or len({r["name"] for r in repos}) != len(repos):
+        raise ValueError("Incomplete data or duplicate repositories")
+    originals = [r for r in repos if not r["fork"]]
+    langs = Counter(r["language"] for r in repos if r["language"])
+    commits = sum(r["commits"] for r in repos)
+    stars = sum(r["stars"] for r in originals)
+    forks = sum(r["forks"] for r in originals)
+    return {
+        "statistics.svg": statistics(len(repos), commits, stars, forks),
+        "languages.svg": languages(langs),
+        "trophies.svg": trophies(commits, len(originals), stars, len(langs)),
+    }
+
+
+def write(repos):
+    readme = ROOT / "README.md"
+    src = readme.read_text(encoding="utf-8")
+    if src.count(START) != 1 or src.count(END) != 1 or src.index(END) < src.index(START):
+        raise ValueError("Check top-projects markers in README.md")
+    updated = src[:src.index(START)] + START + "\n\n" + ranking(repos) + "\n\n" + src[src.index(END):]
+    cards = render(repos)
+    ASSETS.mkdir(exist_ok=True)
+    for file, payload in cards.items():
+        (ASSETS / file).write_text(payload, encoding="utf-8")
+    readme.write_text(updated, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    write(list(projects()))

@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Amal Bijoy
+# Hi, I'm Amal Bijoy <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" alt="👋" width="30" height="30" />
 
 ### Aspiring Software Engineer · AI/ML · Systems Programming
 
@@ -12,7 +12,7 @@ B.Tech in Computer Science and Engineering (AI &amp; ML) · IARE, Hyderabad
 
 ---
 
-## What I'm focused on
+## 🎯 What I'm focused on
 
 <table>
 <tr>
@@ -40,7 +40,7 @@ Building web apps and tools that are easy to set up, test and debug.
 </tr>
 </table>
 
-## Projects
+## 🚀 Projects
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
@@ -50,14 +50,14 @@ Building web apps and tools that are easy to set up, test and debug.
 | [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
 | [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
 
-## Hackathon & team work
+## 🏅 Hackathon & team work
 
 - **[Precedent](https://github.com/amalbijoy/Precedent)** · HackWithHyderabad 3.0<br />
   A React and FastAPI app that tracks sales conversations and deal stages, flags risks and suggests next steps based on the deal's history.
 - **[BobShip](https://github.com/amalbijoy/bobship)** · IBM Bob 2.0 Hackathon<br />
   A TypeScript MCP server runs release checks for IBM Bob. A Python engine scores the results, and a dashboard compares reports before and after a change.
 
-## More projects
+## 🗂️ More projects
 
 <details>
 <summary><b>Open-source, learning, and experimental projects</b></summary>
@@ -77,10 +77,31 @@ Building web apps and tools that are easy to set up, test and debug.
 
 </details>
 
-## Tech stack
+## 💻 Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,py,c,js,ts,html,css,bash,powershell,react,tailwind,vite,nodejs,fastapi,flask,mongodb,sqlite,sklearn,git,github,githubactions,vscode,mint,ubuntu,windows,latex,md&amp;perline=9" alt="Java, Python, C, JavaScript, TypeScript, HTML, CSS, Bash, PowerShell, React, Tailwind CSS, Vite, Node.js, FastAPI, Flask, MongoDB, SQLite, scikit-learn, Git, GitHub, GitHub Actions, VS Code, Linux Mint, Ubuntu, Windows, LaTeX, Markdown" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/x86%20assembly-27527b?style=flat-square" alt="x86 assembly" height="23" />
+  <img src="https://img.shields.io/badge/NASM-27527b?style=flat-square" alt="NASM" height="23" />
+  <img src="https://img.shields.io/badge/Make-27527b?style=flat-square" alt="Make" height="23" />
+  <img src="https://img.shields.io/badge/QEMU-27527b?style=flat-square&amp;logo=qemu&amp;logoColor=white" alt="QEMU" height="23" />
+  <img src="https://img.shields.io/badge/Windows%20Terminal-27527b?style=flat-square" alt="Windows Terminal" height="23" />
+  <br />
+  <img src="https://img.shields.io/badge/SQL-146456?style=flat-square" alt="SQL" height="23" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-146456?style=flat-square" alt="PL/SQL" height="23" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-146456?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" height="23" />
+  <img src="https://img.shields.io/badge/NumPy-146456?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" height="23" />
+  <img src="https://img.shields.io/badge/pandas-146456?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" height="23" />
+  <img src="https://img.shields.io/badge/Streamlit-146456?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" height="23" />
+  <br />
+  <img src="https://img.shields.io/badge/npm-574584?style=flat-square&amp;logo=npm&amp;logoColor=white" alt="npm" height="23" />
+  <img src="https://img.shields.io/badge/Pygame-574584?style=flat-square" alt="Pygame" height="23" />
+  <img src="https://img.shields.io/badge/MCP-574584?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP" height="23" />
+  <img src="https://img.shields.io/badge/Google%20ADK-574584?style=flat-square&amp;logo=google&amp;logoColor=white" alt="Google ADK" height="23" />
+  <img src="https://img.shields.io/badge/Hindsight-574584?style=flat-square" alt="Hindsight" height="23" />
 </p>
 
 <p align="center">
@@ -101,7 +122,39 @@ Building web apps and tools that are easy to set up, test and debug.
 | **Learning** | MERN (MongoDB, Express.js, React, Node.js) · PyTorch |
 | **Coursework** | C# · Kotlin · Flutter · Android Studio |
 
-## Coding & GitHub activity
+## 📊 Coding & GitHub activity
+
+<p align="center">
+  <a href="https://github.com/amalbijoy?tab=repositories"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/statistics.svg" width="400" alt="GitHub statistics for public projects" /></a>
+  <a href="https://github.com/amalbijoy?tab=repositories"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/languages.svg" width="400" alt="Most-used languages by number of projects using each as their primary language" /></a>
+</p>
+
+<p align="center">
+  <sub>Public projects, including forks · Authored commits on default branches · One primary language per project</sub>
+</p>
+
+<details>
+<summary><strong>📈 Top contributed repositories</strong></summary>
+
+<!-- top-projects:start -->
+
+| Repository | Primary language | Authored commits |
+| :-- | :-- | --: |
+| [DSA](https://github.com/amalbijoy/DSA) (fork) | Java | [367](https://github.com/amalbijoy/DSA/commits?author=amalbijoy) |
+| [OS](https://github.com/amalbijoy/OS) | Assembly | [46](https://github.com/amalbijoy/OS/commits?author=amalbijoy) |
+| [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | Python | [36](https://github.com/amalbijoy/AI_Chatbot/commits?author=amalbijoy) |
+| [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | Python | [30](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
+| [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | JavaScript | [28](https://github.com/amalbijoy/Diabetes-Prediction-ML/commits?author=amalbijoy) |
+
+<!-- top-projects:end -->
+
+</details>
+
+### 🏆 GitHub trophies
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/trophies.svg" width="816" alt="Public project milestones for commits, original projects, stars and languages" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=amalbijoy&amp;theme=dark&amp;hide_border=true" alt="Amal's GitHub contribution streak" />
@@ -116,6 +169,10 @@ Building web apps and tools that are easy to set up, test and debug.
 For questions, [email me](mailto:amalbijoy2007@gmail.com) or open an issue on the relevant repository.
 
 Thanks for visiting.
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=amalbijoy&amp;label=Profile%20views&amp;color=475569&amp;style=flat" alt="Profile views" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amal-bijoy-1b368837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>

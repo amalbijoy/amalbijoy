@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="232" viewBox="0 0 420 232" role="img" aria-label="Primary languages by project. Python: 9, HTML: 3, Assembly: 1, Java: 1, JavaScript: 1">
+<title>Primary languages by project. Python: 9, HTML: 3, Assembly: 1, Java: 1, JavaScript: 1</title>
+<g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
+<rect x=".5" y=".5" width="419" height="231" rx="15" fill="#101722" stroke="#303b4b"/>
+<path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18" transform="translate(22 19) scale(1)" fill="none" stroke="#71bdff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="57" y="38" fill="#edf3fa" font-size="20" font-weight="650" text-anchor="start">Most-used languages</text>
+<path d="M22 57h376" stroke="#303b4b"/>
+<path d="M97.417 85.017 A58 58 0 1 1 63.065 190.742" stroke="#71bdff" stroke-width="16" fill="none"/>
+<circle cx="197" cy="83.0" r="5" fill="#71bdff"/>
+<text x="212" y="89.0" fill="#edf3fa" font-size="16" font-weight="400" text-anchor="start">Python</text>
+<text x="394" y="89.0" fill="#71bdff" font-size="16" font-weight="700" text-anchor="end">9</text>
+<path d="M60.772 189.076 A58 58 0 0 1 40.417 126.430" stroke="#ff946a" stroke-width="16" fill="none"/>
+<circle cx="197" cy="113.0" r="5" fill="#ff946a"/>
+<text x="212" y="119.0" fill="#edf3fa" font-size="16" font-weight="400" text-anchor="start">HTML</text>
+<text x="394" y="119.0" fill="#ff946a" font-size="16" font-weight="700" text-anchor="end">3</text>
+<path d="M41.293 123.735 A58 58 0 0 1 51.962 105.255" stroke="#5bdbb0" stroke-width="16" fill="none"/>
+<circle cx="197" cy="143.0" r="5" fill="#5bdbb0"/>
+<text x="212" y="149.0" fill="#edf3fa" font-size="16" font-weight="400" text-anchor="start">Assembly</text>
+<text x="394" y="149.0" fill="#5bdbb0" font-size="16" font-weight="700" text-anchor="end">1</text>
+<path d="M53.859 103.149 A58 58 0 0 1 71.122 90.607" stroke="#c4a3ff" stroke-width="16" fill="none"/>
+<circle cx="197" cy="173.0" r="5" fill="#c4a3ff"/>
+<text x="212" y="179.0" fill="#edf3fa" font-size="16" font-weight="400" text-anchor="start">Java</text>
+<text x="394" y="179.0" fill="#c4a3ff" font-size="16" font-weight="700" text-anchor="end">1</text>
+<path d="M73.711 89.454 A58 58 0 0 1 94.583 85.017" stroke="#f8c564" stroke-width="16" fill="none"/>
+<circle cx="197" cy="203.0" r="5" fill="#f8c564"/>
+<text x="212" y="209.0" fill="#edf3fa" font-size="16" font-weight="400" text-anchor="start">JavaScript</text>
+<text x="394" y="209.0" fill="#f8c564" font-size="16" font-weight="700" text-anchor="end">1</text>
+<text x="96" y="144" fill="#edf3fa" font-size="29" font-weight="700" text-anchor="middle">15</text>
+<text x="96" y="164" fill="#a7b7cd" font-size="13" font-weight="400" text-anchor="middle">projects</text>
+</g>
+</svg>

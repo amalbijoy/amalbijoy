@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="132" viewBox="0 0 856 132" role="img" aria-label="Project milestones. Commits: 500+, Original projects: 10+, Stars earned: 25+, Languages: 5+">
+<title>Project milestones. Commits: 500+, Original projects: 10+, Stars earned: 25+, Languages: 5+</title>
+<g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
+<rect x="6" y="1" width="202" height="130" rx="14" fill="#101722" stroke="#303b4b"/>
+<g transform="translate(107,36)" fill="#f8c564">
+<circle r="26" opacity=".09"/>
+<path d="M-12-14H12L10-3Q9 7 0 8Q-9 7-10-3Z"/>
+<path d="M-11-10H-18Q-18 2-8 2M11-10H18Q18 2 8 2M0 7V14M-7 15H7" fill="none" stroke="#f8c564" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0-10L1.8-6.2L6-5.5L3-2.6L3.7 1.6L0-.4L-3.7 1.6L-3-2.6L-6-5.5L-1.8-6.2Z" fill="#101722"/>
+<path d="M-36-8l1.4 3L-31-4l-3.6 1L-36 0l-1.4-3L-41-4l3.6-1ZM36 2l1.4 3L41 6l-3.6 1L36 10l-1.4-3L31 6l3.6-1Z"/></g>
+<text x="107" y="88" fill="#f8c564" font-size="25" font-weight="700" text-anchor="middle">500+</text>
+<text x="107" y="113" fill="#edf3fa" font-size="16" font-weight="500" text-anchor="middle">Commits</text>
+<rect x="220" y="1" width="202" height="130" rx="14" fill="#101722" stroke="#303b4b"/>
+<g transform="translate(321,36)" fill="#71bdff">
+<circle r="26" opacity=".09"/>
+<path d="M-12-14H12L10-3Q9 7 0 8Q-9 7-10-3Z"/>
+<path d="M-11-10H-18Q-18 2-8 2M11-10H18Q18 2 8 2M0 7V14M-7 15H7" fill="none" stroke="#71bdff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0-10L1.8-6.2L6-5.5L3-2.6L3.7 1.6L0-.4L-3.7 1.6L-3-2.6L-6-5.5L-1.8-6.2Z" fill="#101722"/>
+<path d="M-36-8l1.4 3L-31-4l-3.6 1L-36 0l-1.4-3L-41-4l3.6-1ZM36 2l1.4 3L41 6l-3.6 1L36 10l-1.4-3L31 6l3.6-1Z"/></g>
+<text x="321" y="88" fill="#71bdff" font-size="25" font-weight="700" text-anchor="middle">10+</text>
+<text x="321" y="113" fill="#edf3fa" font-size="16" font-weight="500" text-anchor="middle">Original projects</text>
+<rect x="434" y="1" width="202" height="130" rx="14" fill="#101722" stroke="#303b4b"/>
+<g transform="translate(535,36)" fill="#5bdbb0">
+<circle r="26" opacity=".09"/>
+<path d="M-12-14H12L10-3Q9 7 0 8Q-9 7-10-3Z"/>
+<path d="M-11-10H-18Q-18 2-8 2M11-10H18Q18 2 8 2M0 7V14M-7 15H7" fill="none" stroke="#5bdbb0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0-10L1.8-6.2L6-5.5L3-2.6L3.7 1.6L0-.4L-3.7 1.6L-3-2.6L-6-5.5L-1.8-6.2Z" fill="#101722"/>
+<path d="M-36-8l1.4 3L-31-4l-3.6 1L-36 0l-1.4-3L-41-4l3.6-1ZM36 2l1.4 3L41 6l-3.6 1L36 10l-1.4-3L31 6l3.6-1Z"/></g>
+<text x="535" y="88" fill="#5bdbb0" font-size="25" font-weight="700" text-anchor="middle">25+</text>
+<text x="535" y="113" fill="#edf3fa" font-size="16" font-weight="500" text-anchor="middle">Stars earned</text>
+<rect x="648" y="1" width="202" height="130" rx="14" fill="#101722" stroke="#303b4b"/>
+<g transform="translate(749,36)" fill="#c4a3ff">
+<circle r="26" opacity=".09"/>
+<path d="M-12-14H12L10-3Q9 7 0 8Q-9 7-10-3Z"/>
+<path d="M-11-10H-18Q-18 2-8 2M11-10H18Q18 2 8 2M0 7V14M-7 15H7" fill="none" stroke="#c4a3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0-10L1.8-6.2L6-5.5L3-2.6L3.7 1.6L0-.4L-3.7 1.6L-3-2.6L-6-5.5L-1.8-6.2Z" fill="#101722"/>
+<path d="M-36-8l1.4 3L-31-4l-3.6 1L-36 0l-1.4-3L-41-4l3.6-1ZM36 2l1.4 3L41 6l-3.6 1L36 10l-1.4-3L31 6l3.6-1Z"/></g>
+<text x="749" y="88" fill="#c4a3ff" font-size="25" font-weight="700" text-anchor="middle">5+</text>
+<text x="749" y="113" fill="#edf3fa" font-size="16" font-weight="500" text-anchor="middle">Languages</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: '15 2 * * 1'  # Monday at 07:45 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/profile.py
+      - .github/workflows/profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-cards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'amalbijoy/amalbijoy' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Read public project data and render the cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/profile.py
+      - name: Publish only changed cards and rankings
+        run: |
+          set -eu
+          git add -- README.md assets/statistics.svg assets/languages.svg assets/trophies.svg
+          if git diff --cached --quiet; then
+            echo "Profile figures are unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public project statistics"
+          git push origin HEAD:main
