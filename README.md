@@ -40,6 +40,8 @@ Building web apps and tools that are easy to set up, test and debug.
 </tr>
 </table>
 
+---
+
 ## 🚀 Projects
 
 | Project | What it is | Stack |
@@ -50,12 +52,16 @@ Building web apps and tools that are easy to set up, test and debug.
 | [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
 | [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
 
-## 🏅 Hackathon & team work
+---
 
-- **[Precedent](https://github.com/amalbijoy/Precedent)** · HackWithHyderabad 3.0<br />
+## 🏅 Hackathons & technical events
+
+- **[Precedent](https://github.com/amalbijoy/Precedent)** · Hack With Hyderabad 3.0 · Team Veracity<br />
   A React and FastAPI app that tracks sales conversations and deal stages, flags risks and suggests next steps based on the deal's history.
-- **[BobShip](https://github.com/amalbijoy/bobship)** · IBM Bob 2.0 Hackathon<br />
+- **[BobShip](https://github.com/amalbijoy/bobship)** · IBM Bob 2.0 Hackathon · lablab.ai<br />
   A TypeScript MCP server runs release checks for IBM Bob. A Python engine scores the results, and a dashboard compares reports before and after a change.
+
+---
 
 ## 🗂️ More projects
 
@@ -77,50 +83,99 @@ Building web apps and tools that are easy to set up, test and debug.
 
 </details>
 
+---
+
+## 🎓 Certificates & badges
+
+| Issuer | Credential | Issued |
+| :-- | :-- | :-- |
+| Kaggle | Python Coder and Code Uploader badges | Nov 2026 |
+| Coincent | Artificial Intelligence with Python · Training completion certificate | Feb 2026 |
+| Coincent | Machine Learning with Python · Training completion certificate | Feb 2026 |
+
+---
+
 ## 💻 Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,c,js,ts,html,css,bash,powershell,react,tailwind,vite,nodejs,fastapi,flask,mongodb,sqlite,sklearn,git,github,githubactions,vscode,mint,ubuntu,windows,latex,md&amp;perline=9" alt="Java, Python, C, JavaScript, TypeScript, HTML, CSS, Bash, PowerShell, React, Tailwind CSS, Vite, Node.js, FastAPI, Flask, MongoDB, SQLite, scikit-learn, Git, GitHub, GitHub Actions, VS Code, Linux Mint, Ubuntu, Windows, LaTeX, Markdown" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/x86%20assembly-27527b?style=flat-square" alt="x86 assembly" height="23" />
-  <img src="https://img.shields.io/badge/NASM-27527b?style=flat-square" alt="NASM" height="23" />
-  <img src="https://img.shields.io/badge/Make-27527b?style=flat-square" alt="Make" height="23" />
-  <img src="https://img.shields.io/badge/QEMU-27527b?style=flat-square&amp;logo=qemu&amp;logoColor=white" alt="QEMU" height="23" />
-  <img src="https://img.shields.io/badge/Windows%20Terminal-27527b?style=flat-square" alt="Windows Terminal" height="23" />
-  <br />
-  <img src="https://img.shields.io/badge/SQL-146456?style=flat-square" alt="SQL" height="23" />
-  <img src="https://img.shields.io/badge/PL%2FSQL-146456?style=flat-square" alt="PL/SQL" height="23" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-146456?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" height="23" />
-  <img src="https://img.shields.io/badge/NumPy-146456?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" height="23" />
-  <img src="https://img.shields.io/badge/pandas-146456?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" height="23" />
-  <img src="https://img.shields.io/badge/Streamlit-146456?style=flat-square&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit" height="23" />
-  <br />
-  <img src="https://img.shields.io/badge/npm-574584?style=flat-square&amp;logo=npm&amp;logoColor=white" alt="npm" height="23" />
-  <img src="https://img.shields.io/badge/Pygame-574584?style=flat-square" alt="Pygame" height="23" />
-  <img src="https://img.shields.io/badge/MCP-574584?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP" height="23" />
-  <img src="https://img.shields.io/badge/Google%20ADK-574584?style=flat-square&amp;logo=google&amp;logoColor=white" alt="Google ADK" height="23" />
-  <img src="https://img.shields.io/badge/Hindsight-574584?style=flat-square" alt="Hindsight" height="23" />
-</p>
+<table>
+<tr>
+  <td align="center" valign="top" width="416">
+    <strong>Programming</strong><br /><br />
+    <img src="https://skillicons.dev/icons?i=java,py,c,js,ts&amp;theme=dark" width="186" alt="Java (OOP &amp; DSA), Python, C, JavaScript, TypeScript" /><br />
+    <sub>Java (OOP &amp; DSA) · Python · C · JavaScript · TypeScript</sub><br />
+    <img src="https://img.shields.io/badge/x86%20assembly-101722?style=flat-square" alt="x86 assembly" />
+  </td>
+  <td align="center" valign="top" width="416">
+    <strong>Web &amp; APIs</strong><br /><br />
+    <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,nodejs,fastapi,flask&amp;theme=dark" width="300" alt="HTML, CSS, React, Tailwind CSS, Vite, Node.js, FastAPI, Flask" /><br />
+    <sub>HTML · CSS · React · Tailwind CSS · Vite · Node.js · FastAPI · Flask</sub><br />
+    <img src="https://img.shields.io/badge/Streamlit-101722?style=flat-square&amp;logo=streamlit&amp;logoColor=71bdff" alt="Streamlit" />
+    <img src="https://img.shields.io/badge/npm-101722?style=flat-square&amp;logo=npm&amp;logoColor=71bdff" alt="npm" />
+  </td>
+</tr>
+<tr>
+  <td align="center" valign="top" width="416">
+    <strong>Databases</strong><br /><br />
+    <img src="https://skillicons.dev/icons?i=sqlite,mongodb&amp;theme=dark" width="72" alt="SQLite, MongoDB" /><br />
+    <sub>SQLite · MongoDB</sub><br />
+    <img src="https://img.shields.io/badge/SQL-101722?style=flat-square" alt="SQL" />
+    <img src="https://img.shields.io/badge/PL%2FSQL-101722?style=flat-square" alt="PL/SQL" />
+    <img src="https://img.shields.io/badge/SQLAlchemy-101722?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=5bdbb0" alt="SQLAlchemy" />
+  </td>
+  <td align="center" valign="top" width="416">
+    <strong>Machine learning &amp; data</strong><br /><br />
+    <img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" width="34" alt="scikit-learn" /><br />
+    <sub>scikit-learn</sub><br />
+    <img src="https://img.shields.io/badge/NumPy-101722?style=flat-square&amp;logo=numpy&amp;logoColor=5bdbb0" alt="NumPy" />
+    <img src="https://img.shields.io/badge/pandas-101722?style=flat-square&amp;logo=pandas&amp;logoColor=5bdbb0" alt="pandas" />
+  </td>
+</tr>
+<tr>
+  <td align="center" valign="top" width="416">
+    <strong>Systems &amp; shell</strong><br /><br />
+    <img src="https://skillicons.dev/icons?i=mint,ubuntu,windows,bash,powershell&amp;theme=dark" width="186" alt="Linux Mint, Ubuntu, Windows, Bash, PowerShell" /><br />
+    <sub>Linux Mint · Ubuntu · Windows · Bash · PowerShell</sub><br />
+    <img src="https://img.shields.io/badge/NASM-101722?style=flat-square" alt="NASM" />
+    <img src="https://img.shields.io/badge/Make-101722?style=flat-square" alt="Make" />
+    <img src="https://img.shields.io/badge/QEMU-101722?style=flat-square&amp;logo=qemu&amp;logoColor=c4a3ff" alt="QEMU" />
+    <img src="https://img.shields.io/badge/Windows%20Terminal-101722?style=flat-square" alt="Windows Terminal" />
+  </td>
+  <td align="center" valign="top" width="416">
+    <strong>Development &amp; documentation</strong><br /><br />
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,md,latex&amp;theme=dark" width="224" alt="Git, GitHub, GitHub Actions, VS Code, Markdown, LaTeX" /><br />
+    <sub>Git · GitHub · GitHub Actions · VS Code · Markdown · LaTeX</sub><br />
+    <img src="https://img.shields.io/badge/Pygame-101722?style=flat-square" alt="Pygame" />
+  </td>
+</tr>
+<tr>
+  <td colspan="2" align="center">
+    <strong>Team project tools</strong><br />
+    <sub>Precedent</sub>
+    <img src="https://img.shields.io/badge/Google%20ADK-101722?style=flat-square&amp;logo=google&amp;logoColor=c4a3ff" alt="Google ADK" />
+    <img src="https://img.shields.io/badge/Hindsight-101722?style=flat-square" alt="Hindsight" />
+    &nbsp; · &nbsp; <sub>BobShip</sub>
+    <img src="https://img.shields.io/badge/MCP-101722?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=c4a3ff" alt="MCP" />
+  </td>
+</tr>
+<tr>
+  <td align="center" valign="top" width="416">
+    <strong>Currently learning</strong><br /><br />
+    <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,pytorch&amp;theme=dark" width="186" alt="MERN (MongoDB, Express.js, React, Node.js), PyTorch" /><br />
+    <sub>MERN (MongoDB, Express.js, React, Node.js) · PyTorch</sub>
+  </td>
+  <td align="center" valign="top" width="416">
+    <strong>Coursework</strong><br /><br />
+    <img src="https://skillicons.dev/icons?i=cs,kotlin,flutter,androidstudio&amp;theme=dark" width="148" alt="C#, Kotlin, Flutter, Android Studio" /><br />
+    <sub>C# · Kotlin · Flutter · Android Studio</sub>
+  </td>
+</tr>
+</table>
 
-<p align="center">
-  <strong>Learning &amp; coursework</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=express,pytorch,cs,kotlin,flutter,androidstudio&amp;perline=6" alt="Express.js, PyTorch, C#, Kotlin, Flutter, Android Studio" />
-</p>
+</div>
 
-| Area | Technologies |
-| :-- | :-- |
-| **Programming** | Java (OOP and DSA) · Python · C · x86 assembly · JavaScript · TypeScript |
-| **Web and APIs** | HTML · CSS · React · Tailwind CSS · Vite · Node.js · FastAPI · Flask · Streamlit |
-| **Databases** | SQL · PL/SQL · SQLite · MongoDB · SQLAlchemy |
-| **Machine learning** | NumPy · pandas · scikit-learn |
-| **Systems** | Linux Mint · Ubuntu · Windows · Bash · PowerShell · Windows Terminal · NASM · Make · QEMU |
-| **Development** | Git · GitHub · GitHub Actions · VS Code · npm · Pygame · MCP |
-| **Documentation** | Markdown · LaTeX |
-| **Team project architecture** | Google ADK · Hindsight |
-| **Learning** | MERN (MongoDB, Express.js, React, Node.js) · PyTorch |
-| **Coursework** | C# · Kotlin · Flutter · Android Studio |
+---
 
 ## 📊 Coding & GitHub activity
 
@@ -130,7 +185,12 @@ Building web apps and tools that are easy to set up, test and debug.
 </p>
 
 <p align="center">
-  <sub>Public projects, including forks · Authored commits on default branches · One primary language per project</sub>
+  <sub>Public projects under this account, including forks · Default-branch commits · One primary language per project</sub>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/activity.svg" width="816" alt="Public pull requests and issues, plus contributions and active repositories over the past 12 months" /><br />
+  <sub>Activity across GitHub, including contributions to other developers’ repositories</sub>
 </p>
 
 <div align="center">
@@ -163,7 +223,7 @@ Building web apps and tools that are easy to set up, test and debug.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=amalbijoy&amp;theme=dark&amp;hide_border=true" alt="Amal's GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=amalbijoy&amp;theme=dark&amp;background=101722&amp;border=303B4B&amp;stroke=303B4B&amp;ring=71BDFF&amp;fire=F8C564&amp;currStreakNum=EDF3FA&amp;sideNums=EDF3FA&amp;currStreakLabel=71BDFF&amp;sideLabels=A7B7CD&amp;dates=A7B7CD&amp;border_radius=15" alt="Amal's GitHub contribution streak" />
 </p>
 
 ---
@@ -177,14 +237,14 @@ For questions, [email me](mailto:amalbijoy2007@gmail.com) or open an issue on th
 Thanks for visiting.
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amalbijoy&amp;label=Profile%20views&amp;color=475569&amp;style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=amalbijoy&amp;label=Profile%20views&amp;color=27527b&amp;style=flat-square&amp;labelColor=101722" alt="Profile views" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amal-bijoy-1b368837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/amalbijoy/"><img src="https://img.shields.io/badge/LeetCode-amalbijoy-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode profile" /></a>
-  <a href="https://www.geeksforgeeks.org/profile/amalbijoy"><img src="https://img.shields.io/badge/GeeksforGeeks-amalbijoy-2F8D46?style=for-the-badge&amp;logo=geeksforgeeks&amp;logoColor=white" alt="GeeksforGeeks profile" /></a>
-  <a href="https://www.codechef.com/users/nullkernel"><img src="https://img.shields.io/badge/CodeChef-nullkernel-5B4638?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef profile" /></a>
+  <a href="https://www.linkedin.com/in/amal-bijoy-1b368837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-27527b?style=for-the-badge&amp;labelColor=101722" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/amalbijoy/"><img src="https://img.shields.io/badge/LeetCode-amalbijoy-805613?style=for-the-badge&amp;labelColor=101722&amp;logo=leetcode&amp;logoColor=F8C564" alt="LeetCode profile" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/amalbijoy"><img src="https://img.shields.io/badge/GeeksforGeeks-amalbijoy-146456?style=for-the-badge&amp;labelColor=101722&amp;logo=geeksforgeeks&amp;logoColor=5BDBB0" alt="GeeksforGeeks profile" /></a>
+  <a href="https://www.codechef.com/users/nullkernel"><img src="https://img.shields.io/badge/CodeChef-nullkernel-574584?style=for-the-badge&amp;labelColor=101722&amp;logo=codechef&amp;logoColor=C4A3FF" alt="CodeChef profile" /></a>
 </p>
 
 </div>
