@@ -229,11 +229,11 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 | Repository | Primary language | Authored commits |
 | :-- | :-- | --: |
-| [DSA](https://github.com/amalbijoy/DSA) (fork) | Java | [367](https://github.com/amalbijoy/DSA/commits?author=amalbijoy) |
-| [OS](https://github.com/amalbijoy/OS) | Assembly | [46](https://github.com/amalbijoy/OS/commits?author=amalbijoy) |
-| [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | Python | [36](https://github.com/amalbijoy/AI_Chatbot/commits?author=amalbijoy) |
-| [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | Python | [30](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
-| [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | JavaScript | [28](https://github.com/amalbijoy/Diabetes-Prediction-ML/commits?author=amalbijoy) |
+| 🧩 [DSA](https://github.com/amalbijoy/DSA) (fork) | Java | [367](https://github.com/amalbijoy/DSA/commits?author=amalbijoy) |
+| 🖥️ [OS](https://github.com/amalbijoy/OS) | Assembly | [46](https://github.com/amalbijoy/OS/commits?author=amalbijoy) |
+| 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | Python | [36](https://github.com/amalbijoy/AI_Chatbot/commits?author=amalbijoy) |
+| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | Python | [30](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
+| 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | JavaScript | [28](https://github.com/amalbijoy/Diabetes-Prediction-ML/commits?author=amalbijoy) |
 
 <!-- top-projects:end -->
 
