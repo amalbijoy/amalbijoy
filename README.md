@@ -4,7 +4,7 @@
 
 **Build it. Understand it. Improve it.**
 
-### Aspiring Software Engineer · AI/ML · Systems Programming
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/typing.svg" width="560" alt="Aspiring Software Engineer · AI &amp; Machine Learning · Systems Programming · Java &amp; Python Developer" />
 
 I enjoy building **developer tools** and exploring how **operating systems** work, from the bootloader to the shell.
 
@@ -48,19 +48,41 @@ Building web apps and tools that are easy to set up, test and debug.
 
 ## 🚀 Projects
 
-### ⭐ Featured project · [OS](https://github.com/amalbijoy/OS)
+### ⭐ Featured projects
 
-A 512-byte x86 boot sector loads 16 sectors from disk and switches the CPU to 32-bit protected mode. The C kernel then writes its first message directly to VGA memory.
+<table>
+<tr>
+<td width="416" align="center" valign="top">
 
-```text
-OS: kernel started in 32-bit protected mode.
-```
+### [OS](https://github.com/amalbijoy/OS)
 
-[Bootloader](https://github.com/amalbijoy/OS/blob/main/boot/boot.asm) · [Kernel entry](https://github.com/amalbijoy/OS/blob/main/kernel/entry.asm) · [C kernel](https://github.com/amalbijoy/OS/blob/main/kernel/kernel.c) · [Build with Make and run in QEMU](https://github.com/amalbijoy/OS#build-and-run)
+<sub><i>C · x86 assembly · NASM · Make · QEMU</i></sub>
+
+A 512-byte boot sector reads 16 sectors from disk and switches the CPU to 32-bit protected mode. The C kernel writes its first message directly to VGA memory.
+
+`OS: kernel started in 32-bit protected mode.`
+
+[Bootloader](https://github.com/amalbijoy/OS/blob/main/boot/boot.asm) · [Kernel entry](https://github.com/amalbijoy/OS/blob/main/kernel/entry.asm) · [C kernel](https://github.com/amalbijoy/OS/blob/main/kernel/kernel.c) · [Run in QEMU](https://github.com/amalbijoy/OS#build-and-run)
+
+</td>
+<td width="416" align="center" valign="top">
+
+### [TerminalX](https://github.com/amalbijoy/TerminalX)
+
+<sub><i>Python · psutil · Command-line tools</i></sub>
+
+A cross-platform terminal pairs Windows commands with Unix aliases. Both commands below call the same Python function to display the contents of a file.
+
+`type README.md` &nbsp;·&nbsp; `cat README.md`
+
+[Source](https://github.com/amalbijoy/TerminalX/blob/main/TerminalX.py) · [Aliases](https://github.com/amalbijoy/TerminalX/blob/main/TerminalX.py#L79-L101) · [Tests](https://github.com/amalbijoy/TerminalX/blob/main/tests/test_terminalx.py) · [Examples](https://github.com/amalbijoy/TerminalX#examples)
+
+</td>
+</tr>
+</table>
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| [TerminalX](https://github.com/amalbijoy/TerminalX) | A cross-platform terminal with file, process and network utilities. Windows commands and Unix aliases such as `dir` and `ls` share the same implementation. | Python · psutil |
 | [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
 | [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
 | [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
@@ -235,7 +257,12 @@ OS: kernel started in 32-bit protected mode.
 
 ## 🌐 Connect
 
-For questions, [email me](mailto:amalbijoy2007@gmail.com) or open an issue on the relevant repository.
+<p align="center">
+  <a href="https://www.linkedin.com/in/amal-bijoy-1b368837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-27527b?style=for-the-badge&amp;labelColor=101722" alt="LinkedIn" /></a>
+  <a href="mailto:amalbijoy2007@gmail.com?subject=Hello%20from%20GitHub&amp;body=Hi%20Amal%2C%0D%0A%0D%0AI%20came%20across%20your%20GitHub%20profile%20and%20wanted%20to%20ask%20about%20"><img src="https://img.shields.io/badge/Email-Amal-574584?style=for-the-badge&amp;labelColor=101722&amp;logo=gmail&amp;logoColor=C4A3FF" alt="Email Amal" /></a>
+</p>
+
+For bugs and feature requests, open an issue in the relevant repository.
 
 Thanks for visiting.
 
@@ -244,7 +271,6 @@ Thanks for visiting.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amal-bijoy-1b368837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-27527b?style=for-the-badge&amp;labelColor=101722" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/amalbijoy/"><img src="https://img.shields.io/badge/LeetCode-amalbijoy-805613?style=for-the-badge&amp;labelColor=101722&amp;logo=leetcode&amp;logoColor=F8C564" alt="LeetCode profile" /></a>
   <a href="https://www.geeksforgeeks.org/profile/amalbijoy"><img src="https://img.shields.io/badge/GeeksforGeeks-amalbijoy-146456?style=for-the-badge&amp;labelColor=101722&amp;logo=geeksforgeeks&amp;logoColor=5BDBB0" alt="GeeksforGeeks profile" /></a>
   <a href="https://www.codechef.com/users/nullkernel"><img src="https://img.shields.io/badge/CodeChef-nullkernel-574584?style=for-the-badge&amp;labelColor=101722&amp;logo=codechef&amp;logoColor=C4A3FF" alt="CodeChef profile" /></a>

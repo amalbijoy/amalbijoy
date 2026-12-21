@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="50" viewBox="0 0 560 50" role="img" aria-labelledby="title desc">
+  <title id="title">Amal Bijoy · Aspiring Software Engineer</title>
+  <desc id="desc">AI and machine learning, systems programming, Java and Python development.</desc>
+  <defs>
+    <linearGradient id="ink">
+      <stop offset="0" class="blue" stop-color="#71bdff"/>
+      <stop offset=".49" class="teal" stop-color="#5bdbb0"/>
+      <stop offset="1" class="purple" stop-color="#c4a3ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-color-scheme:light) {
+      .blue { stop-color:#075bad }
+      .teal { stop-color:#06705d }
+      .purple { stop-color:#7145a9 }
+      .prompt { stroke:#06705d }
+      .track .cursor { fill:#7145a9 }
+    }
+    text { font:700 26px ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill:url(#ink) }
+    .track { opacity:0 }
+    .initial { opacity:1 }
+    .cursor { fill:#c4a3ff }
+    /* A complete first line doubles as a still version for reduced motion. */
+    @media (prefers-reduced-motion:no-preference) {
+      .track { animation:select 18s step-end var(--delay) infinite }
+      .keys { animation:typing 18s steps(var(--letters),end) var(--delay) infinite }
+      .cursor { animation:blink .95s step-end infinite }
+    }
+    @keyframes select {
+      0% { opacity:1 }
+      25%,100% { opacity:0 }
+    }
+    @keyframes typing {
+      0%,25%,100% { transform:translateX(var(--offset)) }
+      8%,21% { transform:translateX(0) }
+    }
+    @keyframes blink {
+      0% { opacity:1 }
+      62% { opacity:0 }
+    }
+  </style>
+  <g class="track initial" transform="translate(64 0)" style="--delay:-1.6s;--offset:-416px;--letters:26">
+    <defs>
+      <clipPath id="line1"><rect class="keys" width="416" height="50"/></clipPath>
+    </defs>
+    <path d="M-18 16l9 9-9 9" fill="none" class="prompt" stroke="#5bdbb0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text y="34" textLength="416" lengthAdjust="spacingAndGlyphs" clip-path="url(#line1)">Aspiring Software Engineer</text>
+    <g class="keys"><rect class="cursor" x="420" y="12" width="3" height="28" rx="1"/></g>
+  </g>
+  <g class="track" transform="translate(104 0)" style="--delay:-15.1s;--offset:-336px;--letters:21">
+    <defs>
+      <clipPath id="line2"><rect class="keys" width="336" height="50"/></clipPath>
+    </defs>
+    <path d="M-18 16l9 9-9 9" fill="none" class="prompt" stroke="#5bdbb0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text y="34" textLength="336" lengthAdjust="spacingAndGlyphs" clip-path="url(#line2)">AI &amp; Machine Learning</text>
+    <g class="keys"><rect class="cursor" x="340" y="12" width="3" height="28" rx="1"/></g>
+  </g>
+  <g class="track" transform="translate(120 0)" style="--delay:-10.6s;--offset:-304px;--letters:19">
+    <defs>
+      <clipPath id="line3"><rect class="keys" width="304" height="50"/></clipPath>
+    </defs>
+    <path d="M-18 16l9 9-9 9" fill="none" class="prompt" stroke="#5bdbb0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text y="34" textLength="304" lengthAdjust="spacingAndGlyphs" clip-path="url(#line3)">Systems Programming</text>
+    <g class="keys"><rect class="cursor" x="308" y="12" width="3" height="28" rx="1"/></g>
+  </g>
+  <g class="track" transform="translate(88 0)" style="--delay:-6.1s;--offset:-368px;--letters:23">
+    <defs>
+      <clipPath id="line4"><rect class="keys" width="368" height="50"/></clipPath>
+    </defs>
+    <path d="M-18 16l9 9-9 9" fill="none" class="prompt" stroke="#5bdbb0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text y="34" textLength="368" lengthAdjust="spacingAndGlyphs" clip-path="url(#line4)">Java &amp; Python Developer</text>
+    <g class="keys"><rect class="cursor" x="372" y="12" width="3" height="28" rx="1"/></g>
+  </g>
+</svg>
