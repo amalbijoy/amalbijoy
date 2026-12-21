@@ -10,7 +10,7 @@ I enjoy building **developer tools** and exploring how **operating systems** wor
 
 B.Tech in Computer Science and Engineering (AI &amp; ML) · IARE, Hyderabad
 
-🎌 Anime · 💻 Competitive Programming · 🐧 Linux · 💪 Fitness
+💻 Competitive Programming · 🐧 Linux · 💪 Fitness · 🍥 Anime
 
 </div>
 
