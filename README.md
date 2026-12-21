@@ -85,16 +85,6 @@ Building web apps and tools that are easy to set up, test and debug.
 
 ---
 
-## 🎓 Certificates & badges
-
-| Issuer | Credential | Issued |
-| :-- | :-- | :-- |
-| Kaggle | Python Coder and Code Uploader badges | Nov 2026 |
-| Coincent | Artificial Intelligence with Python · Training completion certificate | Feb 2026 |
-| Coincent | Machine Learning with Python · Training completion certificate | Feb 2026 |
-
----
-
 ## 💻 Tech stack
 
 <div align="center">
