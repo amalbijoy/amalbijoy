@@ -133,8 +133,12 @@ Building web apps and tools that are easy to set up, test and debug.
   <sub>Public projects, including forks · Authored commits on default branches · One primary language per project</sub>
 </p>
 
+<div align="center">
+
 <details>
 <summary><strong>📈 Top contributed repositories</strong></summary>
+
+<br />
 
 <!-- top-projects:start -->
 
@@ -151,6 +155,8 @@ Building web apps and tools that are easy to set up, test and debug.
 </details>
 
 ### 🏆 GitHub trophies
+
+</div>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/trophies.svg" width="816" alt="Public project milestones for commits, original projects, stars and languages" />
