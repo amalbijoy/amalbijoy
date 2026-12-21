@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="143" height="70" viewBox="0 0 143 70" role="img" aria-label="Windows Terminal">
+<title>Windows Terminal</title>
+<style>@media (prefers-color-scheme:light){.base{fill:#f0f4fa}.label{fill:#1c3048}}</style>
+<rect class="base" width="143" height="70" rx="10" fill="#101722"/>
+<g transform="translate(53.5 7)"><rect width="36" height="36" rx="8" fill="#242938"/><g fill="none" stroke="#e1ebfb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="28" height="22" rx="3"/><path d="m10 13 5 5-5 5m8 0h7"/></g></g>
+<text class="label" fill="#e1eaf8" x="71.5" y="60" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Windows Terminal</text>
+</svg>

@@ -1,21 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="50" viewBox="0 0 560 50" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="116" viewBox="0 0 848 116" role="img" aria-labelledby="title desc">
   <title id="title">Amal Bijoy · Aspiring Software Engineer</title>
   <desc id="desc">AI and machine learning, systems programming, Java and Python development.</desc>
   <defs>
-    <linearGradient id="ink">
-      <stop offset="0" class="blue" stop-color="#71bdff"/>
-      <stop offset=".49" class="teal" stop-color="#5bdbb0"/>
-      <stop offset="1" class="purple" stop-color="#c4a3ff"/>
+    <linearGradient id="night">
+      <stop stop-color="#142e4d"/>
+      <stop offset=".33" stop-color="#101d2e"/>
+      <stop offset=".65" stop-color="#151b30"/>
+      <stop offset="1" stop-color="#302452"/>
     </linearGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" x2="848">
+      <stop stop-color="#71bdff"/>
+      <stop offset=".43" stop-color="#5bdbb0"/>
+      <stop offset=".7" stop-color="#91adff"/>
+      <stop offset="1" stop-color="#c4a3ff"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#8acbff"/><stop offset=".5" stop-color="#72e7c6"/><stop offset="1" stop-color="#d3baff"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".85" fill="#bbd6ff" opacity=".14"/>
+    </pattern>
+    <clipPath id="screen"><rect x=".5" y=".5" width="847" height="115" rx="16"/></clipPath>
   </defs>
   <style>
-    @media (prefers-color-scheme:light) {
-      .blue { stop-color:#075bad }
-      .teal { stop-color:#06705d }
-      .purple { stop-color:#7145a9 }
-      .prompt { stroke:#06705d }
-      .track .cursor { fill:#7145a9 }
+    .light { stroke-dasharray:62 1110; stroke-dashoffset:-42 }
+    @media (prefers-reduced-motion:no-preference) {
+      .tide { animation:drift 9s ease-in-out infinite alternate }
+      .echo { animation:drift 11s ease-in-out -8s infinite alternate-reverse }
+      .light { animation:sweep 14s linear infinite }
     }
+    @keyframes drift { from { transform:translate(-16px,-3px) } to { transform:translate(14px,4px) } }
+    @keyframes sweep { from { stroke-dashoffset:100 } to { stroke-dashoffset:-1072 } }
     text { font:700 26px ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill:url(#ink) }
     .track { opacity:0 }
     .initial { opacity:1 }
@@ -39,6 +54,31 @@
       62% { opacity:0 }
     }
   </style>
+  <g clip-path="url(#screen)">
+    <rect width="848" height="116" fill="url(#night)"/>
+    <rect width="848" height="116" fill="url(#dots)"/>
+    <g stroke="url(#edge)" fill="none" stroke-width="1.2" class="tide">
+      <path d="M-52 75 C64 -47 139 135 304 106 S552 133 665 92 S814 -61 914 88" opacity="0.43"/>
+      <path d="M-52 84 C60 -38 146 130 304 107 S552 127 665 96 S814 -50 914 92" opacity="0.4"/>
+      <path d="M-52 93 C56 -29 153 125 304 108 S552 121 665 100 S814 -39 914 96" opacity="0.36"/>
+      <path d="M-52 102 C52 -20 160 120 304 109 S552 115 665 104 S814 -28 914 100" opacity="0.33"/>
+      <path d="M-52 111 C48 -11 167 115 304 110 S552 109 665 108 S814 -17 914 104" opacity="0.3"/>
+      <path d="M-52 120 C44 -2 174 110 304 111 S552 103 665 112 S814 -6 914 108" opacity="0.27"/>
+      <path d="M-52 129 C40 7 181 105 304 112 S552 97 665 116 S814 5 914 112" opacity="0.24"/>
+      <path d="M-52 138 C36 16 188 100 304 113 S552 91 665 120 S814 16 914 116" opacity="0.2"/>
+    </g>
+    <g fill="none" stroke="url(#edge)" class="echo">
+      <path d="M-52 66C86 165 110 56 289 100S577 125 716 84S832 110 908 77" stroke-width="1.5" opacity=".5"/>
+      <path class="light" d="M-52 66C86 165 110 56 289 100S577 125 716 84S832 110 908 77" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+    <g opacity=".85">
+      <circle cx="21" cy="18" r="3.3" fill="#71bdff"/>
+      <circle cx="33" cy="18" r="3.3" fill="#5bdbb0"/>
+      <circle cx="45" cy="18" r="3.3" fill="#c4a3ff"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="847" height="115" rx="16" fill="none" stroke="url(#edge)" stroke-opacity=".33"/>
+  <g transform="translate(88 25) scale(1.2)">
   <g class="track initial" transform="translate(64 0)" style="--delay:-1.6s;--offset:-416px;--letters:26">
     <defs>
       <clipPath id="line1"><rect class="keys" width="416" height="50"/></clipPath>
@@ -70,5 +110,6 @@
     <path d="M-18 16l9 9-9 9" fill="none" class="prompt" stroke="#5bdbb0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
     <text y="34" textLength="368" lengthAdjust="spacingAndGlyphs" clip-path="url(#line4)">Java &amp; Python Developer</text>
     <g class="keys"><rect class="cursor" x="372" y="12" width="3" height="28" rx="1"/></g>
+  </g>
   </g>
 </svg>

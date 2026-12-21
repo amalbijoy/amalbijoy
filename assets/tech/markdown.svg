@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="70" viewBox="0 0 89 70" role="img" aria-label="Markdown">
+<title>Markdown</title>
+<style>@media (prefers-color-scheme:light){.base{fill:#f0f4fa}.label{fill:#1c3048}}</style>
+<rect class="base" width="89" height="70" rx="10" fill="#101722"/>
+<g transform="translate(26.5 7)"><g transform="scale(.140625)" fill="none"><rect width="256" height="256" fill="#242938" rx="60"/><path stroke="#fff" stroke-width="10" d="M217 69H39C33.4772 69 29 73.4772 29 79V177C29 182.523 33.4772 187 39 187H217C222.523 187 227 182.523 227 177V79C227 73.4772 222.523 69 217 69Z"/><path fill="#fff" d="M54 162V94H74L94 119L114 94H134V162H114V123L94 148L74 123V162H54ZM179 162L149 129H169V94H189V129H209L179 162Z"/></g></g>
+<text class="label" fill="#e1eaf8" x="44.5" y="60" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Markdown</text>
+</svg>

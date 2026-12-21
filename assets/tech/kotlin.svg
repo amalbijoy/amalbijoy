@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="70" viewBox="0 0 74 70" role="img" aria-label="Kotlin">
+<title>Kotlin</title>
+<style>@media (prefers-color-scheme:light){.base{fill:#f0f4fa}.label{fill:#1c3048}}</style>
+<rect class="base" width="74" height="70" rx="10" fill="#101722"/>
+<g transform="translate(19 7)"><g transform="scale(.140625)" fill="none">
+<rect width="256" height="256" rx="60" fill="#242938"/>
+<path d="M218 218H38V38H218L128 128L218 218Z" fill="url(#paint0_linear_7_120)"/>
+<defs>
+<linearGradient id="paint0_linear_7_120" x1="218" y1="38" x2="38" y2="218" gradientUnits="userSpaceOnUse">
+<stop offset="0.00343514" stop-color="#E44857"/>
+<stop offset="0.4689" stop-color="#C711E1"/>
+<stop offset="1" stop-color="#7F52FF"/>
+</linearGradient>
+</defs>
+</g></g>
+<text class="label" fill="#e1eaf8" x="37" y="60" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Kotlin</text>
+</svg>

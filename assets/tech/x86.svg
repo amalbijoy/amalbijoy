@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="70" viewBox="0 0 114 70" role="img" aria-label="x86 assembly">
+<title>x86 assembly</title>
+<style>@media (prefers-color-scheme:light){.base{fill:#f0f4fa}.label{fill:#1c3048}}</style>
+<rect class="base" width="114" height="70" rx="10" fill="#101722"/>
+<g transform="translate(39 7)"><rect width="36" height="36" rx="8" fill="#242938"/><g fill="none" stroke="#71bdff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="20" height="20" rx="3"/><path d="M13 5v3m5-3v3m5-3v3m-10 20v3m5-3v3m5-3v3M5 13h3m-3 5h3m-3 5h3m20-10h3m-3 5h3m-3 5h3"/><path d="m15 14-4 4 4 4m6-8 4 4-4 4"/></g></g>
+<text class="label" fill="#e1eaf8" x="57" y="60" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">x86 assembly</text>
+</svg>

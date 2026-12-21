@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="70" viewBox="0 0 100 70" role="img" aria-label="Google ADK">
+<title>Google ADK</title>
+<style>@media (prefers-color-scheme:light){.base{fill:#f0f4fa}.label{fill:#1c3048}}</style>
+<rect class="base" width="100" height="70" rx="10" fill="#101722"/>
+<g transform="translate(32 7)"><rect width="36" height="36" rx="8" fill="#242938"/><g fill="none" stroke="#79c3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 11-7 7 7 7m14-14 7 7-7 7"/><path d="m18 7 2.5 8 4.5 3-4.5 2.5L18 29l-2.5-8.5L11 18l4.5-3Z" fill="#5bdbb0" stroke="none"/></g></g>
+<text class="label" fill="#e1eaf8" x="50" y="60" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Google ADK</text>
+</svg>

@@ -4,7 +4,7 @@
 
 **Build it. Understand it. Improve it.**
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/typing.svg" width="560" alt="Aspiring Software Engineer · AI &amp; Machine Learning · Systems Programming · Java &amp; Python Developer" />
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/typing.svg?v=2" width="100%" alt="Aspiring Software Engineer · AI &amp; Machine Learning · Systems Programming · Java &amp; Python Developer" />
 
 I enjoy building **developer tools** and exploring how **operating systems** work, from the bootloader to the shell.
 
@@ -54,7 +54,7 @@ Building web apps and tools that are easy to set up, test and debug.
 <tr>
 <td width="416" align="center" valign="top">
 
-### [OS](https://github.com/amalbijoy/OS)
+### 🖥️ [OS](https://github.com/amalbijoy/OS)
 
 <sub><i>C · x86 assembly · NASM · Make · QEMU</i></sub>
 
@@ -67,7 +67,7 @@ A 512-byte boot sector reads 16 sectors from disk and switches the CPU to 32-bit
 </td>
 <td width="416" align="center" valign="top">
 
-### [TerminalX](https://github.com/amalbijoy/TerminalX)
+### 💻 [TerminalX](https://github.com/amalbijoy/TerminalX)
 
 <sub><i>Python · psutil · Command-line tools</i></sub>
 
@@ -83,17 +83,17 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
-| [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
-| [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
+| 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
+| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
+| 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 ## 🏅 Hackathons & technical events
 
-- **[Precedent](https://github.com/amalbijoy/Precedent)** · Hack With Hyderabad 3.0 · Team Veracity<br />
+- **📋 [Precedent](https://github.com/amalbijoy/Precedent)** · Hack With Hyderabad 3.0 · Team Veracity<br />
   A React and FastAPI app that tracks sales conversations and deal stages, flags risks and suggests next steps based on the deal's history.
-- **[BobShip](https://github.com/amalbijoy/bobship)** · IBM Bob 2.0 Hackathon · lablab.ai<br />
+- **🚢 [BobShip](https://github.com/amalbijoy/bobship)** · IBM Bob 2.0 Hackathon · lablab.ai<br />
   A TypeScript MCP server runs release checks for IBM Bob. A Python engine scores the results, and a dashboard compares reports before and after a change.
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
@@ -107,14 +107,14 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 | Project | What it is |
 | :-- | :-- |
-| [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game built with Python and Pygame. Features include a seven-piece bag, a hold slot, landing previews, particle effects and sound synthesized with NumPy. |
-| [DSA](https://github.com/amalbijoy/DSA) | Java implementations of searching, sorting, graphs, trees, hashing, linked lists and queues. Forked from [Pranav-173/DSA](https://github.com/Pranav-173/DSA). |
-| [AutoTap](https://github.com/amalbijoy/AutoTap) | A desktop auto-clicker with configurable click rates, global hotkeys and runtime statistics. |
-| [CalcPro](https://github.com/amalbijoy/CalcPro) | A command-line scientific calculator with expression parsing, trigonometry, calculation history and built-in help. |
-| [WebMiner](https://github.com/amalbijoy/WebMiner) | A Python utility that extracts text, links and metadata from static web pages and exports results as JSON, CSV or plain text. |
-| [RecycleRadar](https://github.com/amalbijoy/RecycleRadar) | A recycling center finder that filters sample facilities by name, material and distance. |
-| [SmartPark](https://github.com/amalbijoy/SmartPark) | A parking search and mock booking interface with sample availability, price filters and amenities. |
-| [Farm2Table](https://github.com/amalbijoy/Farm2Table) | A farm-to-consumer storefront prototype with a shopping cart, mock checkout, order tracking and a farmer dashboard. |
+| 🎮 [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game built with Python and Pygame. Features include a seven-piece bag, a hold slot, landing previews, particle effects and sound synthesized with NumPy. |
+| 🧩 [DSA](https://github.com/amalbijoy/DSA) | Java implementations of searching, sorting, graphs, trees, hashing, linked lists and queues. Forked from [Pranav-173/DSA](https://github.com/Pranav-173/DSA). |
+| 🖱️ [AutoTap](https://github.com/amalbijoy/AutoTap) | A desktop auto-clicker with configurable click rates, global hotkeys and runtime statistics. |
+| 🧮 [CalcPro](https://github.com/amalbijoy/CalcPro) | A command-line scientific calculator with expression parsing, trigonometry, calculation history and built-in help. |
+| 🔎 [WebMiner](https://github.com/amalbijoy/WebMiner) | A Python utility that extracts text, links and metadata from static web pages and exports results as JSON, CSV or plain text. |
+| ♻️ [RecycleRadar](https://github.com/amalbijoy/RecycleRadar) | A recycling center finder that filters sample facilities by name, material and distance. |
+| 🅿️ [SmartPark](https://github.com/amalbijoy/SmartPark) | A parking search and mock booking interface with sample availability, price filters and amenities. |
+| 🌾 [Farm2Table](https://github.com/amalbijoy/Farm2Table) | A farm-to-consumer storefront prototype with a shopping cart, mock checkout, order tracking and a farmer dashboard. |
 
 </details>
 
@@ -126,74 +126,102 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 <table>
 <tr>
-  <td align="center" valign="top" width="416">
-    <strong>Programming</strong><br /><br />
-    <img src="https://skillicons.dev/icons?i=java,py,c,js,ts&amp;theme=dark" width="186" alt="Java (OOP &amp; DSA), Python, C, JavaScript, TypeScript" /><br />
-    <sub>Java (OOP &amp; DSA) · Python · C · JavaScript · TypeScript</sub><br />
-    <img src="https://img.shields.io/badge/x86%20assembly-101722?style=flat-square" alt="x86 assembly" />
-  </td>
-  <td align="center" valign="top" width="416">
-    <strong>Web &amp; APIs</strong><br /><br />
-    <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,nodejs,fastapi,flask&amp;theme=dark" width="300" alt="HTML, CSS, React, Tailwind CSS, Vite, Node.js, FastAPI, Flask" /><br />
-    <sub>HTML · CSS · React · Tailwind CSS · Vite · Node.js · FastAPI · Flask</sub><br />
-    <img src="https://img.shields.io/badge/Streamlit-101722?style=flat-square&amp;logo=streamlit&amp;logoColor=71bdff" alt="Streamlit" />
-    <img src="https://img.shields.io/badge/npm-101722?style=flat-square&amp;logo=npm&amp;logoColor=71bdff" alt="npm" />
+  <th align="center" width="156"><strong>Programming</strong><br /><sub>Java · OOP &amp; DSA</sub></th>
+  <td align="center" width="670">
+    <a href="https://dev.java/" title="Java"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/java.svg" width="74" height="70" alt="Java" /></a>
+    <a href="https://www.python.org/" title="Python"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/python.svg" width="74" height="70" alt="Python" /></a>
+    <a href="https://en.cppreference.com/w/c.html" title="C"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/c.svg" width="74" height="70" alt="C" /></a>
+    <a href="https://github.com/amalbijoy/OS/blob/main/boot/boot.asm" title="x86 assembly · OS bootloader"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/x86.svg" width="114" height="70" alt="x86 assembly" /></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/javascript.svg" width="87" height="70" alt="JavaScript" /></a>
+    <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/typescript.svg" width="89" height="70" alt="TypeScript" /></a>
   </td>
 </tr>
 <tr>
-  <td align="center" valign="top" width="416">
-    <strong>Databases</strong><br /><br />
-    <img src="https://skillicons.dev/icons?i=sqlite,mongodb&amp;theme=dark" width="72" alt="SQLite, MongoDB" /><br />
-    <sub>SQLite · MongoDB</sub><br />
-    <img src="https://img.shields.io/badge/SQL-101722?style=flat-square" alt="SQL" />
-    <img src="https://img.shields.io/badge/PL%2FSQL-101722?style=flat-square" alt="PL/SQL" />
-    <img src="https://img.shields.io/badge/SQLAlchemy-101722?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=5bdbb0" alt="SQLAlchemy" />
-  </td>
-  <td align="center" valign="top" width="416">
-    <strong>Machine learning &amp; data</strong><br /><br />
-    <img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" width="34" alt="scikit-learn" /><br />
-    <sub>scikit-learn</sub><br />
-    <img src="https://img.shields.io/badge/NumPy-101722?style=flat-square&amp;logo=numpy&amp;logoColor=5bdbb0" alt="NumPy" />
-    <img src="https://img.shields.io/badge/pandas-101722?style=flat-square&amp;logo=pandas&amp;logoColor=5bdbb0" alt="pandas" />
-  </td>
-</tr>
-<tr>
-  <td align="center" valign="top" width="416">
-    <strong>Systems &amp; shell</strong><br /><br />
-    <img src="https://skillicons.dev/icons?i=mint,ubuntu,windows,bash,powershell&amp;theme=dark" width="186" alt="Linux Mint, Ubuntu, Windows, Bash, PowerShell" /><br />
-    <sub>Linux Mint · Ubuntu · Windows · Bash · PowerShell</sub><br />
-    <img src="https://img.shields.io/badge/NASM-101722?style=flat-square" alt="NASM" />
-    <img src="https://img.shields.io/badge/Make-101722?style=flat-square" alt="Make" />
-    <img src="https://img.shields.io/badge/QEMU-101722?style=flat-square&amp;logo=qemu&amp;logoColor=c4a3ff" alt="QEMU" />
-    <img src="https://img.shields.io/badge/Windows%20Terminal-101722?style=flat-square" alt="Windows Terminal" />
-  </td>
-  <td align="center" valign="top" width="416">
-    <strong>Development &amp; documentation</strong><br /><br />
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,md,latex&amp;theme=dark" width="224" alt="Git, GitHub, GitHub Actions, VS Code, Markdown, LaTeX" /><br />
-    <sub>Git · GitHub · GitHub Actions · VS Code · Markdown · LaTeX</sub><br />
-    <img src="https://img.shields.io/badge/Pygame-101722?style=flat-square" alt="Pygame" />
+  <th align="center" width="156"><strong>Web &amp; APIs</strong></th>
+  <td align="center" width="670">
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/html.svg" width="74" height="70" alt="HTML" /></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/css.svg" width="74" height="70" alt="CSS" /></a>
+    <a href="https://react.dev/" title="React"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/react.svg" width="74" height="70" alt="React" /></a>
+    <a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/tailwindcss.svg" width="104" height="70" alt="Tailwind CSS" /></a>
+    <a href="https://vite.dev/" title="Vite"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/vite.svg" width="74" height="70" alt="Vite" /></a>
+    <br />
+    <a href="https://nodejs.org/" title="Node.js"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/nodejs.svg" width="74" height="70" alt="Node.js" /></a>
+    <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/fastapi.svg" width="74" height="70" alt="FastAPI" /></a>
+    <a href="https://flask.palletsprojects.com/" title="Flask"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/flask.svg" width="74" height="70" alt="Flask" /></a>
+    <a href="https://streamlit.io/" title="Streamlit"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/streamlit.svg" width="80" height="70" alt="Streamlit" /></a>
+    <a href="https://docs.npmjs.com/" title="npm"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/npm.svg" width="74" height="70" alt="npm" /></a>
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center">
-    <strong>Team project tools</strong><br />
-    <sub>Precedent</sub>
-    <img src="https://img.shields.io/badge/Google%20ADK-101722?style=flat-square&amp;logo=google&amp;logoColor=c4a3ff" alt="Google ADK" />
-    <img src="https://img.shields.io/badge/Hindsight-101722?style=flat-square" alt="Hindsight" />
-    &nbsp; · &nbsp; <sub>BobShip</sub>
-    <img src="https://img.shields.io/badge/MCP-101722?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=c4a3ff" alt="MCP" />
+  <th align="center" width="156"><strong>Databases</strong></th>
+  <td align="center" width="670">
+    <a href="https://www.postgresql.org/docs/current/tutorial-sql.html" title="SQL"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/sql.svg" width="74" height="70" alt="SQL" /></a>
+    <a href="https://www.oracle.com/database/technologies/appdev/plsql.html" title="PL/SQL"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/plsql.svg" width="74" height="70" alt="PL/SQL" /></a>
+    <a href="https://sqlite.org/" title="SQLite"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/sqlite.svg" width="74" height="70" alt="SQLite" /></a>
+    <a href="https://www.mongodb.com/docs/" title="MongoDB"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/mongodb.svg" width="84" height="70" alt="MongoDB" /></a>
+    <a href="https://www.sqlalchemy.org/" title="SQLAlchemy"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/sqlalchemy.svg" width="105" height="70" alt="SQLAlchemy" /></a>
   </td>
 </tr>
 <tr>
-  <td align="center" valign="top" width="416">
-    <strong>Currently learning</strong><br /><br />
-    <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,pytorch&amp;theme=dark" width="186" alt="MERN (MongoDB, Express.js, React, Node.js), PyTorch" /><br />
-    <sub>MERN (MongoDB, Express.js, React, Node.js) · PyTorch</sub>
+  <th align="center" width="156"><strong>Machine learning<br />&amp; data</strong></th>
+  <td align="center" width="670">
+    <a href="https://scikit-learn.org/stable/" title="scikit-learn"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/scikitlearn.svg" width="93" height="70" alt="scikit-learn" /></a>
+    <a href="https://numpy.org/" title="NumPy"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/numpy.svg" width="74" height="70" alt="NumPy" /></a>
+    <a href="https://pandas.pydata.org/" title="pandas"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/pandas.svg" width="74" height="70" alt="pandas" /></a>
   </td>
-  <td align="center" valign="top" width="416">
-    <strong>Coursework</strong><br /><br />
-    <img src="https://skillicons.dev/icons?i=cs,kotlin,flutter,androidstudio&amp;theme=dark" width="148" alt="C#, Kotlin, Flutter, Android Studio" /><br />
-    <sub>C# · Kotlin · Flutter · Android Studio</sub>
+</tr>
+<tr>
+  <th align="center" width="156"><strong>Systems &amp; shell</strong></th>
+  <td align="center" width="670">
+    <a href="https://linuxmint.com/" title="Linux Mint"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/mint.svg" width="89" height="70" alt="Linux Mint" /></a>
+    <a href="https://ubuntu.com/" title="Ubuntu"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/ubuntu.svg" width="74" height="70" alt="Ubuntu" /></a>
+    <a href="https://www.microsoft.com/windows" title="Windows"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/windows.svg" width="79" height="70" alt="Windows" /></a>
+    <a href="https://man7.org/linux/man-pages/man1/bash.1.html" title="Bash"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/bash.svg" width="74" height="70" alt="Bash" /></a>
+    <a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/powershell.svg" width="93" height="70" alt="PowerShell" /></a>
+    <br />
+    <a href="https://www.nasm.us/" title="NASM"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/nasm.svg" width="74" height="70" alt="NASM" /></a>
+    <a href="https://github.com/amalbijoy/OS/blob/main/Makefile" title="Make · OS build rules"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/make.svg" width="74" height="70" alt="Make" /></a>
+    <a href="https://www.qemu.org/" title="QEMU"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/qemu.svg" width="74" height="70" alt="QEMU" /></a>
+    <a href="https://github.com/microsoft/terminal" title="Windows Terminal"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/terminal.svg" width="143" height="70" alt="Windows Terminal" /></a>
+  </td>
+</tr>
+<tr>
+  <th align="center" width="156"><strong>Development<br />&amp; documentation</strong></th>
+  <td align="center" width="670">
+    <a href="https://git-scm.com/" title="Git"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/git.svg" width="74" height="70" alt="Git" /></a>
+    <a href="https://github.com/" title="GitHub"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/github.svg" width="74" height="70" alt="GitHub" /></a>
+    <a href="https://github.com/amalbijoy/amalbijoy/actions/workflows/profile.yml" title="GitHub Actions · Weekly profile refresh"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/githubactions.svg" width="121" height="70" alt="GitHub Actions" /></a>
+    <a href="https://code.visualstudio.com/" title="VS Code"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/vscode.svg" width="75" height="70" alt="VS Code" /></a>
+    <a href="https://www.markdownguide.org/" title="Markdown"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/markdown.svg" width="89" height="70" alt="Markdown" /></a>
+    <a href="https://www.latex-project.org/" title="LaTeX"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/latex.svg" width="74" height="70" alt="LaTeX" /></a>
+    <a href="https://www.pygame.org/docs/" title="Pygame"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/pygame.svg" width="74" height="70" alt="Pygame" /></a>
+  </td>
+</tr>
+<tr>
+  <th align="center" width="156"><strong>Team project tools</strong><br /><sub>Precedent · BobShip</sub></th>
+  <td align="center" width="670">
+    <a href="https://google.github.io/adk-docs/" title="Google ADK · Precedent"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/adk.svg" width="100" height="70" alt="Google ADK" /></a>
+    <a href="https://github.com/HindsightAI/hindsight" title="Hindsight · Precedent"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/hindsight.svg" width="83" height="70" alt="Hindsight" /></a>
+    <a href="https://modelcontextprotocol.io/" title="MCP · BobShip"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/mcp.svg" width="74" height="70" alt="MCP" /></a>
+  </td>
+</tr>
+<tr>
+  <th align="center" width="156"><strong>Currently learning</strong><br /><sub>MERN stack · PyTorch</sub></th>
+  <td align="center" width="670">
+    <a href="https://www.mongodb.com/docs/" title="MongoDB"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/mongodb.svg" width="84" height="70" alt="MongoDB" /></a>
+    <a href="https://expressjs.com/" title="Express.js"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/expressjs.svg" width="87" height="70" alt="Express.js" /></a>
+    <a href="https://react.dev/" title="React"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/react.svg" width="74" height="70" alt="React" /></a>
+    <a href="https://nodejs.org/" title="Node.js"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/nodejs.svg" width="74" height="70" alt="Node.js" /></a>
+    <a href="https://pytorch.org/" title="PyTorch"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/pytorch.svg" width="74" height="70" alt="PyTorch" /></a>
+  </td>
+</tr>
+<tr>
+  <th align="center" width="156"><strong>Coursework</strong></th>
+  <td align="center" width="670">
+    <a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/cs.svg" width="74" height="70" alt="C#" /></a>
+    <a href="https://kotlinlang.org/" title="Kotlin"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/kotlin.svg" width="74" height="70" alt="Kotlin" /></a>
+    <a href="https://flutter.dev/" title="Flutter"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/flutter.svg" width="74" height="70" alt="Flutter" /></a>
+    <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/tech/androidstudio.svg" width="120" height="70" alt="Android Studio" /></a>
   </td>
 </tr>
 </table>
@@ -214,8 +242,8 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/activity.svg" width="816" alt="Public pull requests and issues, plus contributions and active repositories over the past 12 months" /><br />
-  <sub>Activity across GitHub, including contributions to other developers’ repositories</sub>
+  <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/activity.svg?v=2" width="816" alt="Public pull requests and issues, contributions and repositories over the past year, and a 12-week contribution graph" /><br />
+  <sub>Each point shows a full week of GitHub contributions, Monday through Sunday, including work in other repositories.</sub>
 </p>
 
 <div align="center">
@@ -255,6 +283,14 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 <div align="center">
 
+## 🧩 Coding profiles
+
+<p align="center">
+  <a href="https://leetcode.com/u/amalbijoy/"><img src="https://img.shields.io/badge/LeetCode-amalbijoy-805613?style=for-the-badge&amp;labelColor=101722&amp;logo=leetcode&amp;logoColor=F8C564" alt="LeetCode profile" /></a>
+  <a href="https://www.geeksforgeeks.org/profile/amalbijoy"><img src="https://img.shields.io/badge/GeeksforGeeks-amalbijoy-146456?style=for-the-badge&amp;labelColor=101722&amp;logo=geeksforgeeks&amp;logoColor=5BDBB0" alt="GeeksforGeeks profile" /></a>
+  <a href="https://www.codechef.com/users/nullkernel"><img src="https://img.shields.io/badge/CodeChef-nullkernel-574584?style=for-the-badge&amp;labelColor=101722&amp;logo=codechef&amp;logoColor=C4A3FF" alt="CodeChef profile" /></a>
+</p>
+
 ## 🌐 Connect
 
 <p align="center">
@@ -270,10 +306,6 @@ Thanks for visiting.
   <img src="https://komarev.com/ghpvc/?username=amalbijoy&amp;label=Profile%20views&amp;color=27527b&amp;style=flat-square&amp;labelColor=101722" alt="Profile views" />
 </p>
 
-<p align="center">
-  <a href="https://leetcode.com/u/amalbijoy/"><img src="https://img.shields.io/badge/LeetCode-amalbijoy-805613?style=for-the-badge&amp;labelColor=101722&amp;logo=leetcode&amp;logoColor=F8C564" alt="LeetCode profile" /></a>
-  <a href="https://www.geeksforgeeks.org/profile/amalbijoy"><img src="https://img.shields.io/badge/GeeksforGeeks-amalbijoy-146456?style=for-the-badge&amp;labelColor=101722&amp;logo=geeksforgeeks&amp;logoColor=5BDBB0" alt="GeeksforGeeks profile" /></a>
-  <a href="https://www.codechef.com/users/nullkernel"><img src="https://img.shields.io/badge/CodeChef-nullkernel-574584?style=for-the-badge&amp;labelColor=101722&amp;logo=codechef&amp;logoColor=C4A3FF" alt="CodeChef profile" /></a>
-</p>
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/footer.svg" width="100%" alt="" />
 
 </div>

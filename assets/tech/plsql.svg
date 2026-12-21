@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="70" viewBox="0 0 74 70" role="img" aria-label="PL/SQL">
+<title>PL/SQL</title>
+<style>@media (prefers-color-scheme:light){.base{fill:#f0f4fa}.label{fill:#1c3048}}</style>
+<rect class="base" width="74" height="70" rx="10" fill="#101722"/>
+<g transform="translate(19 7)"><rect width="36" height="36" rx="8" fill="#242938"/><g fill="none" stroke="#ff9274" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M27 13v-3a10 4 0 0 0-20 0v15q0 3 6 4M7 10a10 4 0 0 0 20 0M7 18q0 3 7 4m5-3-4 5 4 5m7-10 4 5-4 5m-2-11-3 12"/></g></g>
+<text class="label" fill="#e1eaf8" x="37" y="60" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">PL/SQL</text>
+</svg>

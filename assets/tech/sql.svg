@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="70" viewBox="0 0 74 70" role="img" aria-label="SQL">
+<title>SQL</title>
+<style>@media (prefers-color-scheme:light){.base{fill:#f0f4fa}.label{fill:#1c3048}}</style>
+<rect class="base" width="74" height="70" rx="10" fill="#101722"/>
+<g transform="translate(19 7)"><rect width="36" height="36" rx="8" fill="#242938"/><g fill="none" stroke="#6fcfff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="18" cy="10" rx="10" ry="4"/><path d="M8 10v16a10 4 0 0 0 20 0V10M8 18a10 4 0 0 0 20 0"/></g></g>
+<text class="label" fill="#e1eaf8" x="37" y="60" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle">SQL</text>
+</svg>
