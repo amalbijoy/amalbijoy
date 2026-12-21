@@ -4,7 +4,7 @@
 
 ### Aspiring Software Engineer · AI/ML · Systems Programming
 
-I enjoy building **developer tools**, exploring how operating systems boot and finding ways to run **language models on laptops with limited memory**.
+I enjoy building **developer tools** and exploring how **operating systems** work, from the bootloader to the shell.
 
 B.Tech in Computer Science and Engineering (AI &amp; ML) · IARE, Hyderabad
 
@@ -27,7 +27,7 @@ x86 boot code, C kernels, terminals and command-line tools.
 
 ### AI / ML
 
-Training small language models and evaluating how well they write and debug code.
+Working with datasets, comparing classifiers and checking where predictions go wrong.
 
 </td>
 <td width="33%" align="center" valign="top">
@@ -42,7 +42,7 @@ Building web apps and tools that are easy to set up, test and debug.
 
 ## About me
 
-I work mainly with **Java, Python and SQL** on **Linux Mint** and I'm learning to build web apps with the **MERN stack**.
+I work mainly with **Java, Python and SQL** on **Linux Mint**, and I'm learning to build **MERN** apps and evaluate **machine learning models** on new data.
 
 ## Projects
 
@@ -53,10 +53,6 @@ I work mainly with **Java, Python and SQL** on **Linux Mint** and I'm learning t
 | [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
 | [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
 | [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
-
-## AI model development
-
-Experiments in **Google Colab** compare how well small language models write and debug code before and after fine-tuning.
 
 ## Hackathon & team work
 
@@ -101,14 +97,13 @@ Experiments in **Google Colab** compare how well small language models write and
 | **Programming** | Java (OOP and DSA) · Python · C · x86 assembly · JavaScript · TypeScript |
 | **Web and APIs** | HTML · CSS · React · Tailwind CSS · Vite · Node.js · FastAPI · Flask · Streamlit |
 | **Databases** | SQL · PL/SQL · SQLite · MongoDB · SQLAlchemy |
-| **Machine learning** | NumPy · pandas · scikit-learn · Google Colab |
+| **Machine learning** | NumPy · pandas · scikit-learn |
 | **Systems** | Linux Mint · Ubuntu · Windows · Bash · PowerShell · Windows Terminal · NASM · Make · QEMU |
 | **Development** | Git · GitHub · GitHub Actions · VS Code · npm · Pygame · MCP |
 | **Documentation** | Markdown · LaTeX |
 | **Team project architecture** | Google ADK · Hindsight |
 | **Learning** | MERN (MongoDB, Express.js, React, Node.js) · PyTorch |
 | **Coursework** | C# · Kotlin · Flutter · Android Studio |
-| **Exploring** | OpenCode · llama.cpp for local inference |
 
 ## Coding & GitHub activity
 
@@ -122,7 +117,7 @@ Experiments in **Google Colab** compare how well small language models write and
 
 ### Build it. Understand it. Improve it.
 
-Working on operating systems, developer tools or small language models? [Email me](mailto:amalbijoy2007@gmail.com) or open an issue on the relevant repository.
+For questions, [email me](mailto:amalbijoy2007@gmail.com) or open an issue on the relevant repository.
 
 Thanks for visiting.
 
