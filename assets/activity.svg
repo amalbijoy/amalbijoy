@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="118" viewBox="0 0 856 118" role="img" aria-label="All time: 105 public pull requests, 0 public issues. Past 12 months: 844 contributions, 20 public repositories.">
+<title>All time: 105 public pull requests, 0 public issues. Past 12 months: 844 contributions, 20 public repositories.</title>
+<g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
+<rect x="4.5" y=".5" width="419" height="117" rx="15" fill="#101722" stroke="#303b4b"/>
+<text x="214" y="27" fill="#edf3fa" font-size="16" font-weight="600" text-anchor="middle">All time</text>
+<path d="M214 42v58" stroke="#303b4b"/>
+<text x="109" y="69" fill="#71bdff" font-size="27" font-weight="700" text-anchor="middle">105</text>
+<text x="319" y="69" fill="#c4a3ff" font-size="27" font-weight="700" text-anchor="middle">0</text>
+<text x="109" y="95" fill="#a7b7cd" font-size="16" font-weight="400" text-anchor="middle">Pull requests</text>
+<text x="319" y="95" fill="#a7b7cd" font-size="16" font-weight="400" text-anchor="middle">Issues opened</text>
+<rect x="432.5" y=".5" width="419" height="117" rx="15" fill="#101722" stroke="#303b4b"/>
+<text x="642" y="27" fill="#edf3fa" font-size="16" font-weight="600" text-anchor="middle">Past 12 months</text>
+<path d="M642 42v58" stroke="#303b4b"/>
+<text x="537" y="69" fill="#5bdbb0" font-size="27" font-weight="700" text-anchor="middle">844</text>
+<text x="747" y="69" fill="#f8c564" font-size="27" font-weight="700" text-anchor="middle">20</text>
+<text x="537" y="95" fill="#a7b7cd" font-size="16" font-weight="400" text-anchor="middle">Contributions</text>
+<text x="747" y="95" fill="#a7b7cd" font-size="16" font-weight="400" text-anchor="middle">Repositories</text>
+</g>
+</svg>
