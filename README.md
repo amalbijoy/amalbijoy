@@ -42,10 +42,7 @@ Building web apps and tools that are easy to set up, test and debug.
 
 ## About me
 
-- I work mostly with **Java, Python and SQL** on **Linux Mint**.
-- I'm learning the **MERN stack** in a bootcamp, connecting React frontends to MongoDB through Express.js and Node.js.
-- I practice **data structures and algorithms in Java**, from linked lists to graph traversal.
-- I'm open to collaborating on **systems programming, developer tools and applied machine learning**.
+I work mainly with **Java, Python and SQL** on **Linux Mint** and I'm learning to build web apps with the **MERN stack**.
 
 ## Projects
 
@@ -59,11 +56,7 @@ Building web apps and tools that are easy to set up, test and debug.
 
 ## AI model development
 
-How much can a small language model improve at coding while still fitting on a laptop?
-
-> **Data → Training → Evaluation → Optimization → Deployment**
-
-Fine-tuning experiments in Google Colab compare the base model with each checkpoint on the same coding and debugging tasks. New problems test whether the model can apply what it learned. Repeating earlier tests helps catch regressions.
+Experiments in **Google Colab** compare how well small language models write and debug code before and after fine-tuning.
 
 ## Hackathon & team work
 
