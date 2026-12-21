@@ -8,22 +8,22 @@ I'm a B.Tech student in **Computer Science and Engineering (AI & ML)** at IARE, 
 
 **[OS](https://github.com/amalbijoy/OS) · C and x86 assembly**
 
-My [512-byte boot sector](https://github.com/amalbijoy/OS/blob/main/boot/boot.asm) reads 16 sectors from disk and switches the CPU to 32-bit protected mode. From there, a [small C kernel](https://github.com/amalbijoy/OS/blob/main/kernel/kernel.c) writes its first message directly to VGA memory.
+The [512-byte boot sector](https://github.com/amalbijoy/OS/blob/main/boot/boot.asm) loads 16 sectors from disk and switches the CPU to 32-bit protected mode. The [C kernel](https://github.com/amalbijoy/OS/blob/main/kernel/kernel.c) then writes a startup message directly to VGA memory.
 
 **[TerminalX](https://github.com/amalbijoy/TerminalX) · Python**
 
-In my terminal, Windows commands and Unix aliases share the same Python functions. Both `dir` and `ls` list files, while `type` and `cat` display a file's contents.
+TerminalX pairs Windows commands with Unix aliases in a single prompt. Both `dir` and `ls` list files, while `type` and `cat` display a file's contents.
 
 **[TetriX](https://github.com/amalbijoy/TetriX) · Python, Pygame and NumPy**
 
-I built a falling-block game that shows where each piece will land. It synthesizes sound effects from sine waves and deals each of the seven shapes once per shuffled bag.
+TetriX is a falling-block game that previews where each piece will land. Each set of seven pieces contains every shape once, in random order. The game generates sound effects from sine waves.
 
-## Hackathon contributions
+## Hackathon projects
 
-| Team project | What I contributed |
-| --- | --- |
-| [BobShip](https://github.com/amalbijoy/bobship) · IBM Bob 2.0 | I built the [TypeScript MCP server](https://github.com/Pranav-173/bobship/pull/1) that runs release checks and the [dashboard](https://github.com/Pranav-173/bobship/pull/2) for comparing reports before and after a change. |
-| [Precedent](https://github.com/amalbijoy/Precedent) · HackWithHyderabad 3.0 | I contributed the [deal management workflow](https://github.com/Pranav-173/Precedent/pull/1) for tracking sales stages, stakeholders and customer conversations with React, FastAPI and SQLite. |
+| Project | Hackathon | Overview |
+| --- | --- | --- |
+| [BobShip](https://github.com/amalbijoy/bobship) | IBM Bob 2.0 | Runs release checks through a TypeScript MCP server, scores the results in Python and compares reports in a dashboard. |
+| [Precedent](https://github.com/amalbijoy/Precedent) | HackWithHyderabad 3.0 | Tracks sales conversations and deal stages, flags risks and suggests what to do next based on each deal's history. |
 
 ## Tech stack
 
@@ -43,7 +43,7 @@ I built a falling-block game that shows where each piece will land. It synthesiz
 - **Machine learning** · [Diabetes Prediction ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) compares logistic regression and random forest on the same train/test split for an educational demo.
 - **Python utilities** · [CalcPro](https://github.com/amalbijoy/CalcPro) for scientific calculations, [WebMiner](https://github.com/amalbijoy/WebMiner) for exporting page content and [AutoTap](https://github.com/amalbijoy/AutoTap) for desktop automation.
 - **Frontend prototypes** · [Farm2Table](https://github.com/amalbijoy/Farm2Table), [RecycleRadar](https://github.com/amalbijoy/RecycleRadar) and [SmartPark](https://github.com/amalbijoy/SmartPark) use sample data to explore shopping, recycling and parking workflows.
-- **Java practice** · My DSA exercises cover searching, sorting, graphs and trees in a fork of [Pranav-173/DSA](https://github.com/Pranav-173/DSA).
+- **Java practice** · [DSA](https://github.com/amalbijoy/DSA), a fork of [Pranav-173/DSA](https://github.com/Pranav-173/DSA), covers searching, sorting, graphs and trees.
 
 </details>
 
