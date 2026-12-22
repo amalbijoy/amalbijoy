@@ -223,7 +223,12 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
-## 📊 Coding & GitHub activity
+<div align="center">
+
+<details>
+<summary><strong>📊 Coding &amp; GitHub activity</strong></summary>
+
+<br />
 
 <p align="center">
   <a href="https://github.com/amalbijoy?tab=repositories"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/statistics.svg" width="400" alt="GitHub statistics for public projects" /></a>
@@ -239,7 +244,7 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
   <sub>Each point shows a full week of GitHub contributions, Monday through Sunday, including work in other repositories.</sub>
 </p>
 
-<div align="center">
+</details>
 
 <details>
 <summary><strong>📈 Top contributed repositories</strong></summary>
