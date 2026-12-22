@@ -168,6 +168,31 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 </details>
 
 <details>
+<summary><h3>📈 Top contributed repositories</h3></summary>
+
+<div align="center">
+
+---
+
+<!-- top-projects:start -->
+
+| Repository | Primary language | Authored commits |
+| :-- | :-- | --: |
+| 🧩 [DSA](https://github.com/amalbijoy/DSA) (fork) | Java | [367](https://github.com/amalbijoy/DSA/commits?author=amalbijoy) |
+| 🖥️ [OS](https://github.com/amalbijoy/OS) | Assembly | [46](https://github.com/amalbijoy/OS/commits?author=amalbijoy) |
+| 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | Python | [36](https://github.com/amalbijoy/AI_Chatbot/commits?author=amalbijoy) |
+| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | Python | [30](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
+| 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | JavaScript | [28](https://github.com/amalbijoy/Diabetes-Prediction-ML/commits?author=amalbijoy) |
+
+<!-- top-projects:end -->
+
+---
+
+</div>
+
+</details>
+
+<details>
 <summary><h3>📊 Coding &amp; GitHub activity</h3></summary>
 
 <div align="center">
@@ -189,31 +214,6 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 </p>
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
-
-</div>
-
-</details>
-
-<details>
-<summary><h3>📈 Top contributed repositories</h3></summary>
-
-<div align="center">
-
----
-
-<!-- top-projects:start -->
-
-| Repository | Primary language | Authored commits |
-| :-- | :-- | --: |
-| 🧩 [DSA](https://github.com/amalbijoy/DSA) (fork) | Java | [367](https://github.com/amalbijoy/DSA/commits?author=amalbijoy) |
-| 🖥️ [OS](https://github.com/amalbijoy/OS) | Assembly | [46](https://github.com/amalbijoy/OS/commits?author=amalbijoy) |
-| 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | Python | [36](https://github.com/amalbijoy/AI_Chatbot/commits?author=amalbijoy) |
-| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | Python | [30](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
-| 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | JavaScript | [28](https://github.com/amalbijoy/Diabetes-Prediction-ML/commits?author=amalbijoy) |
-
-<!-- top-projects:end -->
-
----
 
 </div>
 
