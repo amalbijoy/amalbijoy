@@ -52,26 +52,18 @@ Building web apps and tools that are easy to set up, test and debug.
 
 ### 🖥️ [OS](https://github.com/amalbijoy/OS)
 
-<sub><i>C · x86 assembly · NASM · Make · QEMU</i></sub>
+<sub><i>C · x86 assembly · QEMU</i></sub>
 
-A 512-byte boot sector reads 16 sectors from disk and switches the CPU to 32-bit protected mode. The C kernel writes its first message directly to VGA memory.
-
-`OS: kernel started in 32-bit protected mode.`
-
-[Bootloader](https://github.com/amalbijoy/OS/blob/main/boot/boot.asm) · [Kernel entry](https://github.com/amalbijoy/OS/blob/main/kernel/entry.asm) · [C kernel](https://github.com/amalbijoy/OS/blob/main/kernel/kernel.c) · [Run in QEMU](https://github.com/amalbijoy/OS#build-and-run)
+A 512-byte bootloader starts a 32-bit C kernel that writes text directly to VGA memory.
 
 </td>
 <td width="416" align="center" valign="top">
 
 ### 💻 [TerminalX](https://github.com/amalbijoy/TerminalX)
 
-<sub><i>Python · psutil · Command-line tools</i></sub>
+<sub><i>Python · psutil</i></sub>
 
-A cross-platform terminal pairs Windows commands with Unix aliases. Both commands below call the same Python function to display the contents of a file.
-
-`type README.md` &nbsp;·&nbsp; `cat README.md`
-
-[Source](https://github.com/amalbijoy/TerminalX/blob/main/TerminalX.py) · [Aliases](https://github.com/amalbijoy/TerminalX/blob/main/TerminalX.py#L79-L101) · [Tests](https://github.com/amalbijoy/TerminalX/blob/main/tests/test_terminalx.py) · [Examples](https://github.com/amalbijoy/TerminalX#examples)
+A cross-platform terminal with Windows commands and Unix aliases like `ls` and `cat`.
 
 </td>
 </tr>
