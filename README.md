@@ -16,7 +16,7 @@ B.Tech in Computer Science and Engineering (AI &amp; ML) · IARE, Hyderabad
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
-## 🎯 What I'm focused on
+### 🎯 What I'm focused on
 
 <table>
 <tr>
@@ -44,11 +44,7 @@ Building web apps and tools that are easy to set up, test and debug.
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
-
-## 🚀 Projects
-
-### ⭐ Featured projects
+### 🚀 Featured projects
 
 <table>
 <tr>
@@ -81,36 +77,25 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
-
-## 🗂️ More projects
+<div align="center">
 
 <details>
-<summary><b>Open-source, learning, and experimental projects</b></summary>
+<summary><strong>🗂️ More projects</strong></summary>
 
 <br />
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
-| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
-| 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
-| 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Tracks sales conversations and deal stages, flags risks and suggests next steps based on each deal’s history. | React · FastAPI · SQLite |
-| 🚢 [BobShip](https://github.com/amalbijoy/bobship) | Runs release checks for IBM Bob, scores the results and compares reports before and after a code change. | TypeScript · Python · MCP |
-| 🎮 [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game built with Python and Pygame. Features include a seven-piece bag, a hold slot, landing previews, particle effects and sound synthesized with NumPy. | Python · Pygame · NumPy |
-| 🧩 [DSA](https://github.com/amalbijoy/DSA) | Java implementations of searching, sorting, graphs, trees, hashing, linked lists and queues. Forked from [Pranav-173/DSA](https://github.com/Pranav-173/DSA). | Java |
-| 🖱️ [AutoTap](https://github.com/amalbijoy/AutoTap) | A desktop auto-clicker with configurable click rates, global hotkeys and runtime statistics. | Python · pynput |
-| 🧮 [CalcPro](https://github.com/amalbijoy/CalcPro) | A command-line scientific calculator with expression parsing, trigonometry, calculation history and built-in help. | Python · `ast` · `math` |
-| 🔎 [WebMiner](https://github.com/amalbijoy/WebMiner) | A Python utility that extracts text, links and metadata from static web pages and exports results as JSON, CSV or plain text. | Python · Requests · Beautiful Soup |
-| ♻️ [RecycleRadar](https://github.com/amalbijoy/RecycleRadar) | A recycling center finder that filters sample facilities by name, material and distance. | HTML · CSS · JavaScript |
-| 🅿️ [SmartPark](https://github.com/amalbijoy/SmartPark) | A parking search and mock booking interface with sample availability, price filters and amenities. | HTML · CSS · JavaScript |
-| 🌾 [Farm2Table](https://github.com/amalbijoy/Farm2Table) | A farm-to-consumer storefront prototype with a shopping cart, mock checkout, order tracking and a farmer dashboard. | HTML · CSS · JavaScript |
+| 🚢 [BobShip](https://github.com/amalbijoy/bobship) | Checks for release blockers and compares readiness scores before and after a code change. | TypeScript · Python · MCP |
+| 🎮 [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game with landing previews, a hold slot and sound effects synthesized from sine waves. | Python · Pygame · NumPy |
+| 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Builds a timeline of sales conversations, flags risks and suggests the next step for each deal. | React · FastAPI · SQLite |
+| 🩺 [Diabetes Prediction](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing precision and recall for logistic regression and random forest on the same test set. | scikit-learn · FastAPI · React |
 
 </details>
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
-## 💻 Tech stack
+### 💻 Tech stack
 
 <div align="center">
 
@@ -218,8 +203,6 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 </div>
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
-
 <div align="center">
 
 <details>
@@ -283,7 +266,7 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 <div align="center">
 
-## 🧩 Coding profiles
+### 🧩 Coding profiles
 
 <p align="center">
   <a href="https://leetcode.com/u/amalbijoy/"><img src="https://img.shields.io/badge/LeetCode-amalbijoy-805613?style=for-the-badge&amp;labelColor=101722&amp;logo=leetcode&amp;logoColor=F8C564" alt="LeetCode profile" /></a>
@@ -291,7 +274,7 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
   <a href="https://www.codechef.com/users/nullkernel"><img src="https://img.shields.io/badge/CodeChef-nullkernel-574584?style=for-the-badge&amp;labelColor=101722&amp;logo=codechef&amp;logoColor=C4A3FF" alt="CodeChef profile" /></a>
 </p>
 
-## 🌐 Connect
+### 🌐 Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amal-bijoy-1b368837b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-27527b?style=for-the-badge&amp;labelColor=101722" alt="LinkedIn" /></a>
