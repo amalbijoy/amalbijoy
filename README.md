@@ -149,10 +149,10 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 </tr>
 </table>
 
-<div align="center">
-
 <details>
-<summary><strong>🗂️ More projects</strong></summary>
+<summary><h3>🗂️ More projects</h3></summary>
+
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
@@ -165,14 +165,14 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
-</details>
-
 </div>
 
-<div align="center">
+</details>
 
 <details>
-<summary><strong>📊 Coding &amp; GitHub activity</strong></summary>
+<summary><h3>📊 Coding &amp; GitHub activity</h3></summary>
+
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
@@ -192,10 +192,14 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
+</div>
+
 </details>
 
 <details>
-<summary><strong>📈 Top contributed repositories</strong></summary>
+<summary><h3>📈 Top contributed repositories</h3></summary>
+
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
@@ -213,10 +217,14 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
+</div>
+
 </details>
 
 <details>
-<summary><strong>🏆 GitHub trophies</strong></summary>
+<summary><h3>🏆 GitHub trophies</h3></summary>
+
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
@@ -226,9 +234,9 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
-</details>
-
 </div>
+
+</details>
 
 <div align="center">
 
