@@ -1,8 +1,6 @@
 <div align="center">
 
-# <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/greeting.svg" width="100%" alt="Hi, I'm Amal Bijoy 👋" />
-
-**Build it. Understand it. Improve it.**
+# <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/greeting.svg?v=2" width="100%" alt="Hi, I'm Amal Bijoy 👋 — Build it. Understand it. Improve it." />
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/typing.svg?v=3" width="480" alt="Aspiring Software Engineer · AI &amp; Machine Learning · Systems Programming · Java &amp; Python Developer" />
 
