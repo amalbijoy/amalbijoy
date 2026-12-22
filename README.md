@@ -154,7 +154,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 <details>
 <summary><strong>🗂️ More projects</strong></summary>
 
-<br />
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
@@ -174,7 +174,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 <details>
 <summary><strong>📊 Coding &amp; GitHub activity</strong></summary>
 
-<br />
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
   <a href="https://github.com/amalbijoy?tab=repositories"><img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/statistics.svg" width="400" alt="GitHub statistics for public projects" /></a>
@@ -197,7 +197,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 <details>
 <summary><strong>📈 Top contributed repositories</strong></summary>
 
-<br />
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 <!-- top-projects:start -->
 
@@ -218,7 +218,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 <details>
 <summary><strong>🏆 GitHub trophies</strong></summary>
 
-<br />
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/trophies.svg" width="816" alt="Public project milestones for commits, original projects, stars and languages" />
