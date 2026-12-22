@@ -16,49 +16,6 @@ B.Tech in Computer Science and Engineering (AI &amp; ML) · IARE, Hyderabad
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
-### 🚀 Featured projects
-
-<table>
-<tr>
-<td width="416" align="center" valign="top">
-
-### 🖥️ [OS](https://github.com/amalbijoy/OS)
-
-<sub><i>C · x86 assembly · QEMU</i></sub>
-
-A 512-byte bootloader starts a 32-bit C kernel that writes text directly to VGA memory.
-
-</td>
-<td width="416" align="center" valign="top">
-
-### 💻 [TerminalX](https://github.com/amalbijoy/TerminalX)
-
-<sub><i>Python · psutil</i></sub>
-
-A cross-platform terminal with Windows commands and Unix aliases like `ls` and `cat`.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<details>
-<summary><strong>🗂️ More projects</strong></summary>
-
-<br />
-
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| 🚢 [BobShip](https://github.com/amalbijoy/bobship) | Checks for release blockers and compares readiness scores before and after a code change. | TypeScript · Python · MCP |
-| 🎮 [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game with landing previews, a hold slot and sound effects synthesized from sine waves. | Python · Pygame · NumPy |
-| 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Builds a timeline of sales conversations, flags risks and suggests the next step for each deal. | React · FastAPI · SQLite |
-| 🩺 [Diabetes Prediction](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing precision and recall for logistic regression and random forest on the same test set. | scikit-learn · FastAPI · React |
-
-</details>
-
-</div>
-
 ### 💻 Tech stack
 
 <div align="center">
@@ -164,6 +121,49 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
   </td>
 </tr>
 </table>
+
+</div>
+
+### 🚀 Featured projects
+
+<table>
+<tr>
+<td width="416" align="center" valign="top">
+
+### 🖥️ [OS](https://github.com/amalbijoy/OS)
+
+<sub><i>C · x86 assembly · QEMU</i></sub>
+
+A 512-byte bootloader starts a 32-bit C kernel that writes text directly to VGA memory.
+
+</td>
+<td width="416" align="center" valign="top">
+
+### 💻 [TerminalX](https://github.com/amalbijoy/TerminalX)
+
+<sub><i>Python · psutil</i></sub>
+
+A cross-platform terminal with Windows commands and Unix aliases like `ls` and `cat`.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<details>
+<summary><strong>🗂️ More projects</strong></summary>
+
+<br />
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| 🚢 [BobShip](https://github.com/amalbijoy/bobship) | Checks for release blockers and compares readiness scores before and after a code change. | TypeScript · Python · MCP |
+| 🎮 [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game with landing previews, a hold slot and sound effects synthesized from sine waves. | Python · Pygame · NumPy |
+| 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Builds a timeline of sales conversations, flags risks and suggests the next step for each deal. | React · FastAPI · SQLite |
+| 🩺 [Diabetes Prediction](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing precision and recall for logistic regression and random forest on the same test set. | scikit-learn · FastAPI · React |
+
+</details>
 
 </div>
 
