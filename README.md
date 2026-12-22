@@ -4,7 +4,7 @@
 
 **Build it. Understand it. Improve it.**
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/typing.svg?v=3" width="560" alt="Aspiring Software Engineer · AI &amp; Machine Learning · Systems Programming · Java &amp; Python Developer" />
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/typing.svg?v=3" width="480" alt="Aspiring Software Engineer · AI &amp; Machine Learning · Systems Programming · Java &amp; Python Developer" />
 
 I enjoy building **developer tools** and exploring how **operating systems** work, from the bootloader to the shell.
 
