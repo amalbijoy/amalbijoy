@@ -16,34 +16,6 @@ B.Tech in Computer Science and Engineering (AI &amp; ML) · IARE, Hyderabad
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
-### 🎯 What I'm focused on
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### Systems
-
-x86 boot code, C kernels, terminals and command-line tools.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### AI / ML
-
-Working with datasets, comparing classifiers and checking where predictions go wrong.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### Engineering
-
-Building web apps and tools that are easy to set up, test and debug.
-
-</td>
-</tr>
-</table>
-
 ### 🚀 Featured projects
 
 <table>
