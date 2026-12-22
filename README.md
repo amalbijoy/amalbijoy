@@ -262,9 +262,10 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 </details>
 
-### 🏆 GitHub trophies
+<details>
+<summary><strong>🏆 GitHub trophies</strong></summary>
 
-</div>
+<br />
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/trophies.svg" width="816" alt="Public project milestones for commits, original projects, stars and languages" />
@@ -273,6 +274,10 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=amalbijoy&amp;theme=dark&amp;background=101722&amp;border=303B4B&amp;stroke=303B4B&amp;ring=71BDFF&amp;fire=F8C564&amp;currStreakNum=EDF3FA&amp;sideNums=EDF3FA&amp;currStreakLabel=71BDFF&amp;sideLabels=A7B7CD&amp;dates=A7B7CD&amp;border_radius=15" alt="Amal's GitHub contribution streak" />
 </p>
+
+</details>
+
+</div>
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
