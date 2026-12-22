@@ -81,14 +81,6 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 </tr>
 </table>
 
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
-| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
-| 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
-| 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Tracks sales conversations and deal stages, flags risks and suggests next steps based on each deal’s history. | React · FastAPI · SQLite |
-| 🚢 [BobShip](https://github.com/amalbijoy/bobship) | Runs release checks for IBM Bob, scores the results and compares reports before and after a code change. | TypeScript · Python · MCP |
-
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 ## 🗂️ More projects
@@ -98,16 +90,21 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 <br />
 
-| Project | What it is |
-| :-- | :-- |
-| 🎮 [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game built with Python and Pygame. Features include a seven-piece bag, a hold slot, landing previews, particle effects and sound synthesized with NumPy. |
-| 🧩 [DSA](https://github.com/amalbijoy/DSA) | Java implementations of searching, sorting, graphs, trees, hashing, linked lists and queues. Forked from [Pranav-173/DSA](https://github.com/Pranav-173/DSA). |
-| 🖱️ [AutoTap](https://github.com/amalbijoy/AutoTap) | A desktop auto-clicker with configurable click rates, global hotkeys and runtime statistics. |
-| 🧮 [CalcPro](https://github.com/amalbijoy/CalcPro) | A command-line scientific calculator with expression parsing, trigonometry, calculation history and built-in help. |
-| 🔎 [WebMiner](https://github.com/amalbijoy/WebMiner) | A Python utility that extracts text, links and metadata from static web pages and exports results as JSON, CSV or plain text. |
-| ♻️ [RecycleRadar](https://github.com/amalbijoy/RecycleRadar) | A recycling center finder that filters sample facilities by name, material and distance. |
-| 🅿️ [SmartPark](https://github.com/amalbijoy/SmartPark) | A parking search and mock booking interface with sample availability, price filters and amenities. |
-| 🌾 [Farm2Table](https://github.com/amalbijoy/Farm2Table) | A farm-to-consumer storefront prototype with a shopping cart, mock checkout, order tracking and a farmer dashboard. |
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
+| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
+| 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
+| 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Tracks sales conversations and deal stages, flags risks and suggests next steps based on each deal’s history. | React · FastAPI · SQLite |
+| 🚢 [BobShip](https://github.com/amalbijoy/bobship) | Runs release checks for IBM Bob, scores the results and compares reports before and after a code change. | TypeScript · Python · MCP |
+| 🎮 [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game built with Python and Pygame. Features include a seven-piece bag, a hold slot, landing previews, particle effects and sound synthesized with NumPy. | Python · Pygame · NumPy |
+| 🧩 [DSA](https://github.com/amalbijoy/DSA) | Java implementations of searching, sorting, graphs, trees, hashing, linked lists and queues. Forked from [Pranav-173/DSA](https://github.com/Pranav-173/DSA). | Java |
+| 🖱️ [AutoTap](https://github.com/amalbijoy/AutoTap) | A desktop auto-clicker with configurable click rates, global hotkeys and runtime statistics. | Python · pynput |
+| 🧮 [CalcPro](https://github.com/amalbijoy/CalcPro) | A command-line scientific calculator with expression parsing, trigonometry, calculation history and built-in help. | Python · `ast` · `math` |
+| 🔎 [WebMiner](https://github.com/amalbijoy/WebMiner) | A Python utility that extracts text, links and metadata from static web pages and exports results as JSON, CSV or plain text. | Python · Requests · Beautiful Soup |
+| ♻️ [RecycleRadar](https://github.com/amalbijoy/RecycleRadar) | A recycling center finder that filters sample facilities by name, material and distance. | HTML · CSS · JavaScript |
+| 🅿️ [SmartPark](https://github.com/amalbijoy/SmartPark) | A parking search and mock booking interface with sample availability, price filters and amenities. | HTML · CSS · JavaScript |
+| 🌾 [Farm2Table](https://github.com/amalbijoy/Farm2Table) | A farm-to-consumer storefront prototype with a shopping cart, mock checkout, order tracking and a farmer dashboard. | HTML · CSS · JavaScript |
 
 </details>
 
