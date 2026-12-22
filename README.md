@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Amal Bijoy <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" alt="👋" width="30" height="30" />
+# <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/greeting.svg" width="100%" alt="Hi, I'm Amal Bijoy 👋" />
 
 **Build it. Understand it. Improve it.**
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/typing.svg?v=2" width="100%" alt="Aspiring Software Engineer · AI &amp; Machine Learning · Systems Programming · Java &amp; Python Developer" />
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/typing.svg?v=3" width="560" alt="Aspiring Software Engineer · AI &amp; Machine Learning · Systems Programming · Java &amp; Python Developer" />
 
 I enjoy building **developer tools** and exploring how **operating systems** work, from the bootloader to the shell.
 
@@ -86,15 +86,8 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 | 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | A chat prototype that stores conversations in MongoDB and uses recent messages to answer follow-up questions. | FastAPI · Streamlit · MongoDB |
 | 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | A local password security lab for use with owned or explicitly authorized test data. | Python · Flask |
 | 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing logistic regression and random forest on the same split of the Pima Indians Diabetes dataset. | scikit-learn · FastAPI · React |
-
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
-
-## 🏅 Hackathons & technical events
-
-- **📋 [Precedent](https://github.com/amalbijoy/Precedent)** · Hack With Hyderabad 3.0 · Team Veracity<br />
-  A React and FastAPI app that tracks sales conversations and deal stages, flags risks and suggests next steps based on the deal's history.
-- **🚢 [BobShip](https://github.com/amalbijoy/bobship)** · IBM Bob 2.0 Hackathon · lablab.ai<br />
-  A TypeScript MCP server runs release checks for IBM Bob. A Python engine scores the results, and a dashboard compares reports before and after a change.
+| 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Tracks sales conversations and deal stages, flags risks and suggests next steps based on each deal’s history. | React · FastAPI · SQLite |
+| 🚢 [BobShip](https://github.com/amalbijoy/bobship) | Runs release checks for IBM Bob, scores the results and compares reports before and after a code change. | TypeScript · Python · MCP |
 
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
