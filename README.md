@@ -224,10 +224,6 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
   <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/trophies.svg" width="816" alt="Public project milestones for commits, original projects, stars and languages" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=amalbijoy&amp;theme=dark&amp;background=101722&amp;border=303B4B&amp;stroke=303B4B&amp;ring=71BDFF&amp;fire=F8C564&amp;currStreakNum=EDF3FA&amp;sideNums=EDF3FA&amp;currStreakLabel=71BDFF&amp;sideLabels=A7B7CD&amp;dates=A7B7CD&amp;border_radius=15" alt="Amal's GitHub contribution streak" />
-</p>
-
 <img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 </details>
@@ -235,6 +231,10 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 </div>
 
 <div align="center">
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=amalbijoy&amp;theme=dark&amp;background=101722&amp;border=303B4B&amp;stroke=303B4B&amp;ring=71BDFF&amp;fire=F8C564&amp;currStreakNum=EDF3FA&amp;sideNums=EDF3FA&amp;currStreakLabel=71BDFF&amp;sideLabels=A7B7CD&amp;dates=A7B7CD&amp;border_radius=15" alt="Amal's GitHub contribution streak" />
+</p>
 
 ### 🧩 Coding profiles
 
