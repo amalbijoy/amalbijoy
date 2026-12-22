@@ -224,6 +224,8 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
   <sub>Each point shows a full week of GitHub contributions, Monday through Sunday, including work in other repositories.</sub>
 </p>
 
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
+
 </details>
 
 <details>
@@ -242,6 +244,8 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 | 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | JavaScript | [28](https://github.com/amalbijoy/Diabetes-Prediction-ML/commits?author=amalbijoy) |
 
 <!-- top-projects:end -->
+
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 </details>
 
