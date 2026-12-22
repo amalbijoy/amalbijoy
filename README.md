@@ -203,6 +203,8 @@ A cross-platform terminal pairs Windows commands with Unix aliases. Both command
 
 </div>
 
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
+
 <div align="center">
 
 <details>
