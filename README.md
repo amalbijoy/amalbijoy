@@ -152,7 +152,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
+---
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
@@ -161,7 +161,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 | 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Builds a timeline of sales conversations, flags risks and suggests the next step for each deal. | React · FastAPI · SQLite |
 | 🩺 [Diabetes Prediction](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing precision and recall for logistic regression and random forest on the same test set. | scikit-learn · FastAPI · React |
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
+---
 
 </div>
 
@@ -199,7 +199,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
+---
 
 <!-- top-projects:start -->
 
@@ -213,7 +213,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 
 <!-- top-projects:end -->
 
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
+---
 
 </div>
 
