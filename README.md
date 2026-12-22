@@ -163,11 +163,11 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 | 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Builds a timeline of sales conversations, flags risks and suggests the next step for each deal. | React · FastAPI · SQLite |
 | 🩺 [Diabetes Prediction](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing precision and recall for logistic regression and random forest on the same test set. | scikit-learn · FastAPI · React |
 
+<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
+
 </details>
 
 </div>
-
-<img src="https://raw.githubusercontent.com/amalbijoy/amalbijoy/main/assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
