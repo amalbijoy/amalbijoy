@@ -181,10 +181,10 @@ A cross-platform command prompt with 43 built-ins and 19 aliases in both Python 
 | Repository | Primary language | Authored commits |
 | :-- | :-- | --: |
 | 🧩 [DSA](https://github.com/amalbijoy/DSA) (fork) | Java | [367](https://github.com/amalbijoy/DSA/commits?author=amalbijoy) |
-| 🖥️ [OS](https://github.com/amalbijoy/OS) | Assembly | [46](https://github.com/amalbijoy/OS/commits?author=amalbijoy) |
+| 🖥️ [OS](https://github.com/amalbijoy/OS) | Python | [48](https://github.com/amalbijoy/OS/commits?author=amalbijoy) |
+| 💻 [TerminalX](https://github.com/amalbijoy/TerminalX) | Python | [43](https://github.com/amalbijoy/TerminalX/commits?author=amalbijoy) |
 | 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | Python | [36](https://github.com/amalbijoy/AI_Chatbot/commits?author=amalbijoy) |
-| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) (research only) | Python | [30](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
-| 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | JavaScript | [28](https://github.com/amalbijoy/Diabetes-Prediction-ML/commits?author=amalbijoy) |
+| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) (research only) | Python | [31](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
 
 <!-- top-projects:end -->
 
