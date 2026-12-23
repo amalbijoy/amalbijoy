@@ -17,7 +17,8 @@ START = "<!-- top-projects:start -->"
 END = "<!-- top-projects:end -->"
 PROJECT_ICONS = {
     "OS": "🖥️", "TerminalX": "💻", "AI_Chatbot": "🤖", "Password-Cracker": "🔐",
-    "Diabetes-Prediction-ML": "🩺", "Precedent": "📋", "bobship": "🚢", "TetriX": "🎮",
+    "Diabetes-Prediction-ML": "🩺", "Precedent": "📋", "bobship": "🚢", "Games": "🎮",
+    "NeoEdit": "📝", "Student-Registration": "🎓",
     "DSA": "🧩", "AutoTap": "🖱️", "CalcPro": "🧮", "WebMiner": "🔎",
     "RecycleRadar": "♻️", "SmartPark": "🅿️", "Farm2Table": "🌾",
 }
@@ -308,6 +309,8 @@ def ranking(repos):
         fork = " (fork)" if r["fork"] else ""
         history = f"{url}/commits?author={OWNER}"
         title = f'{PROJECT_ICONS.get(name, "📦")} [{name}]({url})'
+        if name == "Password-Cracker":
+            title += " (research only)"
         lines.append(f'| {title}{fork} | {r["language"] or "—"} | [{r["commits"]:,}]({history}) |')
     return "\n".join(lines)
 

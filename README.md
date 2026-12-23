@@ -139,9 +139,9 @@ A 512-byte bootloader starts a 32-bit C kernel that writes text directly to VGA 
 
 ### 💻 [TerminalX](https://github.com/amalbijoy/TerminalX)
 
-<sub><i>Python · psutil</i></sub>
+<sub><i>Python · C · psutil</i></sub>
 
-A cross-platform terminal with Windows commands and Unix aliases like `ls` and `cat`.
+A cross-platform command prompt with 43 built-ins and 19 aliases in both Python and C.
 
 </td>
 </tr>
@@ -157,9 +157,11 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
 | 🚢 [BobShip](https://github.com/amalbijoy/bobship) | Checks for release blockers and compares readiness scores before and after a code change. | TypeScript · Python · MCP |
-| 🎮 [TetriX](https://github.com/amalbijoy/TetriX) | A falling-block game with landing previews, a hold slot and sound effects synthesized from sine waves. | Python · Pygame · NumPy |
+| 🎮 [Games](https://github.com/amalbijoy/Games) | TetriX features landing previews and synthesized audio. Snake saves your best score locally. | Python · Pygame · Tkinter |
+| 📝 [NeoEdit](https://github.com/amalbijoy/NeoEdit) | A desktop text editor with find and replace, Base64 tools and PDF export. | Python · Tkinter · fpdf2 |
 | 📋 [Precedent](https://github.com/amalbijoy/Precedent) | Builds a timeline of sales conversations, flags risks and suggests the next step for each deal. | React · FastAPI · SQLite |
 | 🩺 [Diabetes Prediction](https://github.com/amalbijoy/Diabetes-Prediction-ML) | An educational demo comparing precision and recall for logistic regression and random forest on the same test set. | scikit-learn · FastAPI · React |
+| 🎓 [Student Registration](https://github.com/amalbijoy/Student-Registration) | A form for adding, finding and updating sample student records by roll number. | Python · Streamlit · Supabase |
 
 ---
 
@@ -181,7 +183,7 @@ A cross-platform terminal with Windows commands and Unix aliases like `ls` and `
 | 🧩 [DSA](https://github.com/amalbijoy/DSA) (fork) | Java | [367](https://github.com/amalbijoy/DSA/commits?author=amalbijoy) |
 | 🖥️ [OS](https://github.com/amalbijoy/OS) | Assembly | [46](https://github.com/amalbijoy/OS/commits?author=amalbijoy) |
 | 🤖 [AI_Chatbot](https://github.com/amalbijoy/AI_Chatbot) | Python | [36](https://github.com/amalbijoy/AI_Chatbot/commits?author=amalbijoy) |
-| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) | Python | [30](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
+| 🔐 [Password-Cracker](https://github.com/amalbijoy/Password-Cracker) (research only) | Python | [30](https://github.com/amalbijoy/Password-Cracker/commits?author=amalbijoy) |
 | 🩺 [Diabetes-Prediction-ML](https://github.com/amalbijoy/Diabetes-Prediction-ML) | JavaScript | [28](https://github.com/amalbijoy/Diabetes-Prediction-ML/commits?author=amalbijoy) |
 
 <!-- top-projects:end -->
