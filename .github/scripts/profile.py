@@ -116,11 +116,17 @@ def projects():
     for repo in pages(f"users/{OWNER}/repos", type="owner", sort="full_name"):
         name = repo["name"]
         if (repo["private"] or repo["visibility"] != "public" or name.lower() == OWNER
-                or repo["owner"]["login"].lower() != OWNER or repo["size"] == 0):
+                or repo["owner"]["login"].lower() != OWNER):
             continue
         if not re.fullmatch(r"[A-Za-z0-9_.-]+", name):
             raise ValueError("Unexpected repository name")
-        commits = pages(f"repos/{OWNER}/{quote(name)}/commits", author=OWNER)
+        # Newly pushed repositories can have a default branch before their size updates.
+        project = f"repos/{OWNER}/{quote(name)}"
+        if repo["size"] == 0 and not any(
+            branch["name"] == repo["default_branch"] for branch in pages(f"{project}/branches")
+        ):
+            continue
+        commits = pages(f"{project}/commits", author=OWNER)
         yield dict(name=name, fork=repo["fork"], language=repo["language"],
                    stars=repo["stargazers_count"], forks=repo["forks_count"],
                    commits=sum(1 for _ in commits))
